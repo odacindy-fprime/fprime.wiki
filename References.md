@@ -18,6 +18,7 @@
 |  x  | github jpl fprime docs wiki             |                   | https://github.jpl.nasa.gov/FPRIME/fprime-docs/wiki |
 |  x  | submitting to F'                        |                   | https://github.jpl.nasa.gov/FPRIME/fprime-sw/wiki/Submitting-to-F%C2%B4#checking-out-the-code-for-future-contributions |
 |     | Projects and Deployments what are they? |                   | https://fprime.jpl.nasa.gov/devel/docs/user-manual/overview/proj-dep/ |
+| Simple onboarding guide |                      |                   |  https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/So-You-Want-To-Work-on-F%C2%B4:-A-Simple-On%E2%80%90Boarding-Guide|
 
 
 
