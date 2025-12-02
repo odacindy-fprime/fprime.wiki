@@ -1,4 +1,9 @@
 
+F´ infrastructure coordination (Team Sprint Tag-Up) | Wednesday 2:00pm-3:00pm, 301-169 and Teams
+
+
+
+F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 301-169 and [Teams](https://teams.microsoft.com/l/meetup-join/19%3alYOW5i2dViLzSjyrvnYLRGvide0PZO0ul4sIni4AgNc1%40thread.tacv2/1761582252427?context=%7b%22Tid%22%3a%22545921e0-10ef-4398-8713-9832ac563dad%22%2c%22Oid%22%3a%22ed014f33-faad-4e7e-8a13-496549e5506a%22%7d)
 
 
 | Key | Item                                    | Description/Notes | URL |
@@ -19,7 +24,8 @@
 |  x  | submitting to F'                        |                   | https://github.jpl.nasa.gov/FPRIME/fprime-sw/wiki/Submitting-to-F%C2%B4#checking-out-the-code-for-future-contributions |
 |     | Projects and Deployments what are they? |                   | https://fprime.jpl.nasa.gov/devel/docs/user-manual/overview/proj-dep/ |
 |  x  | Simple onboarding guide                 |                   |  https://github.jpl.nasa.gov/FPRIME/fprime-open-source-re view/wiki/So-You-Want-To-Work-on-F%C2%B4:-A-Simple-On%E2%80%90Boarding-Guide|
-
+|     | F'  FIT CI Setup Gu9ide                 |                   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/F'-Platform-CI---Reusable-FIT-CI-Setup-Guide|
+|  x  | Adding new features to F'               |                   |  https://github.com/nasa/fpp/wiki/Adding-New-Features-to-FPP#integration-with-f-prime |
 
 
 
