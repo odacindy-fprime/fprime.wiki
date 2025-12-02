@@ -43,5 +43,17 @@
             -- Adding Library: MyDeployment_Top
             -- Adding Deployment: MyDeployment
             -- Build files have been written to: /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native
+  * build project
+    * fprime-util build
+      *     -- Installing: /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-artifacts/Darwin/MyDeployment/dict/MyDeploymentTopologyDictionary.json
+            etc. 
+  * go to deployment directory and build (actually, this was not needed since it was up-to-date)
+    * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/MyDeployment
+    * fprime-util build
+  * 
+
+
+
+
 
 
