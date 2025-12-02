@@ -1,4 +1,5 @@
 * Ticket: https://github.com/nasa/fprime/issues/4270
+* Review  https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md
 * Follow instructions on https://nasa.github.io/fprime/INSTALL.html on how to install an existing project
   * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA
   * mkdir crc-prmDb
@@ -72,7 +73,7 @@
 
 Questions for Fprime Team
 * Where to find the Onboarding Collective Notes link
-* Where to find the open source contributing.md page
+* Where to find the open source contributing.md page:   https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md
 
 
 
