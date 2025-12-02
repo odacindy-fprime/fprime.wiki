@@ -50,7 +50,15 @@
   * go to deployment directory and build (actually, this was not needed since it was up-to-date)
     * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/MyDeployment
     * fprime-util build
-  * 
+  * Go to the deployment directory and run gds
+    * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/MyDeployment
+    * fprime-gds (which brought up GDS in a browser the the green do appears)
+    * Try to send command and check evrs and channels   (this worked)
+  * Now create branch
+
+
+
+
 
 
 
