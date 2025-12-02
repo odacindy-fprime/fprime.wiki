@@ -24,3 +24,5 @@
            -- Create a new deployment --
            fprime-util new --deployment
 
+  * cd /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
+  * . fprime-venv/bin/activate
