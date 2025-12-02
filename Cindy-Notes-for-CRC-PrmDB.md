@@ -59,7 +59,28 @@
     * go to top level of the fprime project
       * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
       * git checkout -b issue-4270-addCrcChkToPrmDb
-  *
+  *  IMPORTANT: Here are the changes Tim made when he made the CRC file changes: 
+     * See https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commits/devel/Svc/PrmDb
+       * first commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c
+       * second commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/631f4b906ce6da43ca4ddc46809932fb41f6c12b
+       * third commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f
+       * maybe? see git log 
+         commit 4141d3475005c1bb47b9352e804cf9a65e5d8369
+         Author: Gene <mereweth@jpl.nasa.gov>
+         Date:   Wed Aug 22 12:17:38 2018 -0700
+         Print unsigned crc into file; remove CURRENT symlink if it exists; add lineidx to startup log EVR in case delivered out of order
+       * maybe? see  git log
+         commit 2ff0cec8614859ea692410ae16184a88bce8446a (origin/fix/better-crc-32)
+         Author: M Starch <Michael.D.Starch@jpl.nasa.gov>
+         Date:   Wed Oct 31 17:14:24 2018 -0700
+         nn/crmstarch: test update to add a safer CRC32
+
+  * IMPORTANT: there was a change in symbols from the PrmDb code in Leonardo https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/tree/devel/Svc/PrmDb versus the current fprime project https://github.com/odacindy-fprime/fprime/tree/devel/Svc/PrmDb
+    * This change in symbol naming was documented in https://github.com/odacindy-fprime/fprime/blob/devel/Svc/PrmDb/changed-symbols.txt
+      * Leonardo
+        * PRM_WRITE_OPEN  foundin PrmDbComponentAi.xml, PrmDbEvrDict.xml and PrmDbImpl.cpp
+      * Current fprime 
+        * OPEN - found in PrmDb.fpp and PrmDbImpl.cpp
 
 
  
