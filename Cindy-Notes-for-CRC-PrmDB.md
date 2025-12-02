@@ -24,5 +24,9 @@
            -- Create a new deployment --
            fprime-util new --deployment
 
-  * cd /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
-  * . fprime-venv/bin/activate
+  * go to project directory and activate venv
+    * cd /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
+    * . fprime-venv/bin/activate
+  * Create a new deployment (note that you should be in the project directory, which is /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
+    * fprime-util new --deployment  (see https://wiki.jpl.nasa.gov/display/msrsrl/FPRIME+Map and search for 'build deployment')
+
