@@ -55,6 +55,24 @@
     * fprime-gds (which brought up GDS in a browser the the green do appears)
     * Try to send command and check evrs and channels   (this worked)
   * Now create branch
+    * go to top level of the fprime project
+      * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
+      * git checkout -b issue-4270-addCrcChkToPrmDb
+  *
+
+
+ 
+
+
+
+
+
+
+
+
+Questions for Fprime Team
+* Where to find the Onboarding Collective Notes link
+* Where to find the open source contributing.md page
 
 
 
