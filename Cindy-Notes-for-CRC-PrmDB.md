@@ -27,8 +27,12 @@
   * go to project directory and activate venv
     * cd /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
     * . fprime-venv/bin/activate
-  * Create a new deployment (note that you should be in the project directory, which is /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
+  * Create a new deployment (note that you should be in the project directory, which is /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime)
     * fprime-util new --deployment  (see https://wiki.jpl.nasa.gov/display/msrsrl/FPRIME+Map and search for 'build deployment') 
       * <img width="819" height="188" alt="image" src="https://github.com/user-attachments/assets/8367bab2-b31b-4604-b7d7-584552ec6edc" />
+  * Generate the build environment for the project/deployment
+    * fprime-util generate  ((note that you should be in the project directory, which is /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime)
+      *    (fprime-venv) MT-207201:fprime coda$ fprime-util generate
+[INFO] Generating build directory at: /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native
 
 
