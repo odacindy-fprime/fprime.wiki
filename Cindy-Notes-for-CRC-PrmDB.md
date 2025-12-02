@@ -7,5 +7,20 @@
   * fprime-bootstrap clone git@github.com:odacindy-fprime/fprime.git
     *      [INFO] Cloning out F´ project in /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb ...
            [INFO] Creating virtual environment in /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/fprime-venv ...
+           Congratulations! You have successfully created a new F´ project.
 
+           A git repository has been initialized and F´ has been added as a
+           submodule, you can now create your first commit.
+
+           Get started with your F´ project:
+
+           -- Remember to always activate the virtual environment --
+           cd /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime
+           . fprime-venv/bin/activate
+
+           -- Create a new component --
+           fprime-util new --component
+
+           -- Create a new deployment --
+           fprime-util new --deployment
 
