@@ -88,15 +88,9 @@
        * CRC_PLACE, CRC_REAL
   * In PrmDbEventDict.fppi
     * Add PrmFileBadCrc EVR in current fprime that corresponds to the PrmFileBadCrc EVR found https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c in file Svc/PrmDb/PrmDbComponentAI.xml
+      
+      <img width="486" height="137" alt="image" src="https://github.com/user-attachments/assets/b23f7b57-c955-41d2-b930-fb4ca837a962" />
 
-      @ parameter file failed CRC
-      event PrmFileBadCrc(
-                       readCrc: U32  @< The read CRC
-                       compCrc: U32  @< The computed CRC
-                        ) \
-           severity warning high \
-           id 12 \
-           format "Parameter file failed CRC. Read: 0x{x} Computed: 0x{x}"
   * In PrmDbImpl.cpp
     * 
 
