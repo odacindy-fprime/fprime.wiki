@@ -88,6 +88,7 @@
        * CRC_PLACE, CRC_REAL
   * In PrmDbEventDict.fppi
     * Add PrmFileBadCrc EVR in current fprime that corresponds to the PrmFileBadCrc EVR found https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c in file Svc/PrmDb/PrmDbComponentAI.xml
+
       @ parameter file failed CRC
       event PrmFileBadCrc(
                        readCrc: U32  @< The read CRC
