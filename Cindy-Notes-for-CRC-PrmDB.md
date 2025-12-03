@@ -105,6 +105,8 @@
     * Add "read CRC from beginning of file" to readParamFileImpl().  NOTE: in leonardo it was in readParamFile()
        <img width="794" height="708" alt="image" src="https://github.com/user-attachments/assets/65f41c75-94ce-4453-be65-0af54b6d434d" />
     * Add computeCrc() method
+      <img width="535" height="130" alt="image" src="https://github.com/user-attachments/assets/bb98f379-45fe-4a42-841c-f491142203b9" />
+
 
  
 
@@ -125,7 +127,7 @@
 
 
 Questions for Fprime Team
-* what type should I change the NATIVE_UINT_TYPE  in computeCrc  to?  see https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c at the bottom of the  PrmDbImpl.cpp file
+* what type should I change the NATIVE_UINT_TYPE  in computeCrc  to?  see https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c at the bottom of the  PrmDbImpl.cpp file   FwSizeType??
   <img width="632" height="157" alt="image" src="https://github.com/user-attachments/assets/8e15f48f-0426-4f97-8f12-ee38fb55d531" />
 
 
