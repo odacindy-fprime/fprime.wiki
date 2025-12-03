@@ -100,7 +100,10 @@
       <img width="399" height="46" alt="image" src="https://github.com/user-attachments/assets/cd0bf628-1d91-4dde-97d4-f5683fa71dcf" />
     * Add a few computeCrc calls in PRM_SAVE_FILE_cmdHandler()
       <img width="899" height="753" alt="image" src="https://github.com/user-attachments/assets/27e0a756-74a8-4eca-b7fa-1d03befbab7a" />
-    * 
+    * Add "seek to beginning and write CRC value" in PRM_SAVE_FILE_cmdHandler()
+      <img width="618" height="145" alt="image" src="https://github.com/user-attachments/assets/c012cac1-1121-424c-85bc-48b2d49188f7" />
+
+
 
       
 
