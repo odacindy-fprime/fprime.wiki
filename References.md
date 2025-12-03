@@ -1,7 +1,8 @@
 
-F´ infrastructure coordination (Team Sprint Tag-Up) | Wednesday 2:00pm-3:00pm, 301-169 and Teams
-
-
+F Prime Office Hours
+WORKFLOW  [9:04 AM](https://jpl.slack.com/archives/C016PK78WP4/p1764781482915829)
+Reminder: Office Hours this afternoon from 1pm to 2pm!
+Hybrid meeting: Join us in 301-169 or on [Teams](https://teams.microsoft.com/l/meetup-join/19%3alYOW5i2dViLzSjyrvnYLRGvide0PZO0ul4sIni4AgNc1%40thread.tacv2/1759856987485?context=%7b%22Tid%22%3a%22545921e0-10ef-4398-8713-9832ac563dad%22%2c%22Oid%22%3a%22ed014f33-faad-4e7e-8a13-496549e5506a%22%7d) :microsoft-teams: (edited)
 
 F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 301-169 and [Teams](https://teams.microsoft.com/l/meetup-join/19%3alYOW5i2dViLzSjyrvnYLRGvide0PZO0ul4sIni4AgNc1%40thread.tacv2/1761582252427?context=%7b%22Tid%22%3a%22545921e0-10ef-4398-8713-9832ac563dad%22%2c%22Oid%22%3a%22ed014f33-faad-4e7e-8a13-496549e5506a%22%7d)
 
@@ -31,7 +32,6 @@ F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 30
 |  x  |  Contributing Guidelines (open source CONTRIBUTING.md)| Important!!!|https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |
 |     | Onboarding Collective Notes             |   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/On%E2%80%90Boarding-Collective-Notes|                   
 
-* Where to find the open source contributing.md page:   https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md
 
 
 
