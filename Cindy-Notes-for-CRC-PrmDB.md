@@ -92,8 +92,10 @@
       <img width="486" height="137" alt="image" src="https://github.com/user-attachments/assets/b23f7b57-c955-41d2-b930-fb4ca837a962" />
 
   * In PrmDbImpl.cpp
-    * 
-
+    * Add <Utils/Hash/libcrc/libz_crc.h> include file 
+      * #include <Utils/Hash/libcrc/lib_crc.h>
+    * Add "write  placeholder for  the CRC" in PRM_SAVE_FILE_cmdHandler()
+      <img width="548" height="146" alt="image" src="https://github.com/user-attachments/assets/2c098ada-e351-48bd-9d87-c64c1a19c2c7" />
 
 
  
