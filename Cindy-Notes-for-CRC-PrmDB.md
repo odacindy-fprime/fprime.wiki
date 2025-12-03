@@ -102,6 +102,10 @@
       <img width="899" height="753" alt="image" src="https://github.com/user-attachments/assets/27e0a756-74a8-4eca-b7fa-1d03befbab7a" />
     * Add "seek to beginning and write CRC value" in PRM_SAVE_FILE_cmdHandler()
       <img width="618" height="145" alt="image" src="https://github.com/user-attachments/assets/c012cac1-1121-424c-85bc-48b2d49188f7" />
+    * Add "read CRC from beginning of file" to readParamFileImpl().  NOTE: in leonardo it was in readParamFile()
+       <img width="794" height="708" alt="image" src="https://github.com/user-attachments/assets/65f41c75-94ce-4453-be65-0af54b6d434d" />
+
+ 
 
 
 
