@@ -106,6 +106,16 @@
        <img width="794" height="708" alt="image" src="https://github.com/user-attachments/assets/65f41c75-94ce-4453-be65-0af54b6d434d" />
     * Add computeCrc() method
       <img width="535" height="130" alt="image" src="https://github.com/user-attachments/assets/bb98f379-45fe-4a42-841c-f491142203b9" />
+  * In PrmDbImpl.hpp 
+    * add m_crcBuffer and computeCrc() method 
+      <img width="609" height="100" alt="image" src="https://github.com/user-attachments/assets/863bc949-d163-4c81-9dfb-376a69d8669f" />
+  * In config/PrmDbImplCfg.hpp  (/Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/default/config
+) 
+    *  Add PRMDB_CRC_BUFFER_SIZE 
+       <img width="852" height="100" alt="image" src="https://github.com/user-attachments/assets/c94f5b60-0fc2-4f3b-bfc3-2149f565728f" />
+
+
+
 
 
  
