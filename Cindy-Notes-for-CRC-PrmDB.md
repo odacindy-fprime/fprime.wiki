@@ -81,6 +81,24 @@
         * PRM_WRITE_OPEN  foundin PrmDbComponentAi.xml, PrmDbEvrDict.xml and PrmDbImpl.cpp
       * Current fprime 
         * OPEN - found in PrmDb.fpp and PrmDbImpl.cpp
+  * In PrmDb.fpp 
+    * Add to enum PrmReadError
+       * CRC, CRC_SIZE, CRC_BUFFER, SEEK_ZERO
+    * Add to enum PrmWriteError
+       * CRC_PLACE, CRC_REAL
+  * In PrmDbEventDict.fppi
+    * Add PrmFileBadCrc EVR in current fprime that corresponds to the PrmFileBadCrc EVR found https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c in file Svc/PrmDb/PrmDbComponentAI.xml
+      @ parameter file failed CRC
+      event PrmFileBadCrc(
+                       readCrc: U32  @< The read CRC
+                       compCrc: U32  @< The computed CRC
+                        ) \
+           severity warning high \
+           id 12 \
+           format "Parameter file failed CRC. Read: 0x{x} Computed: 0x{x}"
+  * In PrmDbImpl.cpp
+    * 
+
 
 
  
