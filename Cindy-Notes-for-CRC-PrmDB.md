@@ -106,8 +106,7 @@
 
 
 Questions for Fprime Team
-* Where to find the Onboarding Collective Notes link: See Quick Links at this web page: https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki
-* Where to find the open source contributing.md page:   https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md
+
 
 
 
