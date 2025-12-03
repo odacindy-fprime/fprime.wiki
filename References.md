@@ -6,6 +6,8 @@ F´ infrastructure coordination (Team Sprint Tag-Up) | Wednesday 2:00pm-3:00pm, 
 F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 301-169 and [Teams](https://teams.microsoft.com/l/meetup-join/19%3alYOW5i2dViLzSjyrvnYLRGvide0PZO0ul4sIni4AgNc1%40thread.tacv2/1761582252427?context=%7b%22Tid%22%3a%22545921e0-10ef-4398-8713-9832ac563dad%22%2c%22Oid%22%3a%22ed014f33-faad-4e7e-8a13-496549e5506a%22%7d)
 
 
+
+
 | Key | Item                                    | Description/Notes | URL |
 | --- | --------------------------------------- | ----------------- | ----------------------------------------- |
 |  x  | fprime repo on odacindy-fprime github   | Content 2         | https://github.com/odacindy-fprime/fprime |
@@ -26,9 +28,11 @@ F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 30
 |  x  | Simple onboarding guide                 |                   |  https://github.jpl.nasa.gov/FPRIME/fprime-open-source-re view/wiki/So-You-Want-To-Work-on-F%C2%B4:-A-Simple-On%E2%80%90Boarding-Guide|
 |     | F'  FIT CI Setup Gu9ide                 |                   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/F'-Platform-CI---Reusable-FIT-CI-Setup-Guide|
 |  x  | Adding new features to F'               |                   |  https://github.com/nasa/fpp/wiki/Adding-New-Features-to-FPP#integration-with-f-prime |
-|  x  |  Contributing Guidelines                | Important!!!      | https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |
+|  x  |  Contributing Guidelines 
+(open source CONTRIBUTING.md)                | Important!!!      | https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |
 |     | Onboarding Collective Notes             |   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/On%E2%80%90Boarding-Collective-Notes|                   
 
+* Where to find the open source contributing.md page:   https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md
 
 
 
