@@ -30,7 +30,8 @@ F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 30
 |     | F'  FIT CI Setup Gu9ide                 |                   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/F'-Platform-CI---Reusable-FIT-CI-Setup-Guide|
 |  x  | Adding new features to F'               |                   |  https://github.com/nasa/fpp/wiki/Adding-New-Features-to-FPP#integration-with-f-prime |
 |  x  |  Contributing Guidelines (open source CONTRIBUTING.md)| Important!!!|https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |
-|     | Onboarding Collective Notes             |   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/On%E2%80%90Boarding-Collective-Notes|                   
+|     | Onboarding Collective Notes             |                   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/On%E2%80%90Boarding-Collective-Notes| 
+|  x  | How to Run Tests (see "Run Tests" section |                 | https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |                  
 
 
 
