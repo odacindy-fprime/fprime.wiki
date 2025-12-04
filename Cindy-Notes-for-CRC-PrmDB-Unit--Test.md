@@ -1,5 +1,7 @@
 * Example of prmDb CRC change in Leonardo  https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c  (see Svc/PrmDb/test/ut/xxxx)
-* Unit Testing Documentation:  https://fprime.jpl.nasa.gov/devel/docs/user-manual/overview/unit-testing/#unit-testing
+* Unit Testing Documentation:  
+  * https://fprime.jpl.nasa.gov/devel/docs/user-manual/overview/unit-testing/#unit-testing
+  * https://fprime.jpl.nasa.gov/latest/tutorials-led-blinker/docs/led-blinker/#6-led-blinker-unit-testing
 * How to run Unit Tests: https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md (see "Run Tests" section)
 * https://fprime.jpl.nasa.gov/latest/docs/user-manual/overview/development-practice/#develop-ports-and-components  (see "Component Unit Testing")
 * [Svc::PrmDb Component](https://fprime.jpl.nasa.gov/latest/Svc/PrmDb/docs/sdd/#1-introduction)
@@ -10,6 +12,14 @@
   <img width="767" height="332" alt="image" src="https://github.com/user-attachments/assets/87479aff-1db7-42bc-b61d-604958c283f8" />asi
   * So, basically this line in PrmDbTestMain.cpp, line 26:     Svc::PrmDbImpl impl("PrmDbImpl"); is calling the constructor in PrmDbImpl.cpp  shown below:
     <img width="791" height="249" alt="image" src="https://github.com/user-attachments/assets/4e8e26b4-88db-41e5-959b-8e4558ab6bf7" />
+* Need to generate a unit test build cache (even if there are already existing unit tests, since it creates certain files that we will need in order to build when you have  a new fprime sandbox 
+  * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/svc/PrmDb
+  * fprime-util  generate --ut
+    
+* Need to build the unit tests
+  * fprime-util build --ut  
+* Next need to do a check which runs the unit tests
+  * fprime-util check
 
 
 
