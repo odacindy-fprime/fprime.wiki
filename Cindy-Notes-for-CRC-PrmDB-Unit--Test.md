@@ -22,10 +22,11 @@
     -- [FPRIME] Installation directory: /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-artifacts
     -- Build files have been written to: /Users/coda/Library/CloudStorage/OneDrive-JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut
 
-* Need to build the unit tests
-  * fprime-util build --ut  
-* Next need to do a check which runs the unit tests
+* Need to build the unit tests  OR do the check below
+  * fprime-util build --ut
+* Next need to do a check which builds and runs the unit tests
   * fprime-util check
+    [fprime-unit-test-check-output.docx](https://github.com/user-attachments/files/23945304/fprime-unit-test-check-output.docx)
 
 
 
