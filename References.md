@@ -31,7 +31,8 @@ F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 30
 |  x  | Adding new features to F'               |                   |  https://github.com/nasa/fpp/wiki/Adding-New-Features-to-FPP#integration-with-f-prime |
 |  x  |  Contributing Guidelines (open source CONTRIBUTING.md)| Important!!!|https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |
 |     | Onboarding Collective Notes             |                   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/On%E2%80%90Boarding-Collective-Notes| 
-|  x  | How to Run Tests (see "Run Tests" section |                 | https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |                  
+|  x  | How to Run Tests (see "Run Tests" section |                 | https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md | 
+|  x  | Unit Testing in F'                      |                   |  https://fprime.jpl.nasa.gov/devel/docs/user-manual/overview/unit-testing/ |                 
 
 
 
