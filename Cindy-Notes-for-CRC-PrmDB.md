@@ -113,6 +113,12 @@
 ) 
     *  Add PRMDB_CRC_BUFFER_SIZE 
        <img width="852" height="100" alt="image" src="https://github.com/user-attachments/assets/c94f5b60-0fc2-4f3b-bfc3-2149f565728f" />
+  * Get a clean build and make sure GDS still works
+    * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/MyDeployment
+    * fprime-util build
+    * fprime-gds (which brought up GDS in a browser the the green do appears)
+    * Try to send command and check evrs and channels   (this worked)
+
 
 
 
