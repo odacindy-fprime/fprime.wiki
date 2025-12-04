@@ -27,6 +27,10 @@
 * Next need to do a check which builds and runs the unit tests
   * fprime-util check
     [fprime-unit-test-check-output.docx](https://github.com/user-attachments/files/23945304/fprime-unit-test-check-output.docx)
+* Where to find PrmDbGTestBase.hpp and cpp  and PrmDbgTesterBase.hpp and cpp
+  * /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb
+    <img width="859" height="192" alt="image" src="https://github.com/user-attachments/assets/f9aa4a67-3eea-4508-8eb0-f87f443b52d4" />
+
 
 
 
