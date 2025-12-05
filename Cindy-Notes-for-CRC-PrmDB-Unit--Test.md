@@ -67,8 +67,7 @@
         * CMD_PRM_COMMIT_STAGED: handle  PRM_COMMIT_STAGED command
 
   * print out REQUIREMENT ID PDB-002:  
-    <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/3e386151-35bf-48a7-b3ad-2e204cb3d2f5" />
-
+    <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/87faabb2-021b-41bd-8a88-181932fe8093" />
       * invoke_to_getPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
          <img width="532" height="318" alt="image" src="https://github.com/user-attachments/assets/30a13c55-2a39-4116-946d-aed6cfee8245" />
          * calls m_to_getPrm([portNum].invoke(id,  val); to get the parameter from the port connected to getPrm
