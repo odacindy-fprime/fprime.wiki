@@ -43,6 +43,7 @@
 * [Leonardo Command and Event Dictionary](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/docs/PrmDb.md)
 * [Leonardo Unit Test Ouput](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/test/ut/output/test.txt)
 * PrmDbTester.cpp 
+  * set val = 0x10; and id = 0x21;
   * set REQUIREMENT  ID to PDB=003 
     <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/60fc25d6-c7d0-4c63-9e8a-4c40656fdeef" />
   * this->invoke_to_setPrm(0, id, pBuff);  
@@ -71,9 +72,10 @@
       * invoke_to_getPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
          <img width="532" height="318" alt="image" src="https://github.com/user-attachments/assets/30a13c55-2a39-4116-946d-aed6cfee8245" />
          * calls m_to_getPrm([portNum].invoke(id,  val); to get the parameter from the port connected to getPrm
+      * update  the value to 0x25;
       * invoke_to_setPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
         *  which sends the prm to the param database, then  dispatches the message
-      * 
+      * m_impl.doDispatch() which  dispatches the message
 <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/634cd55b-ecbe-41f5-a125-df1453457a24" />
 
 invoke_to_getPrm()
