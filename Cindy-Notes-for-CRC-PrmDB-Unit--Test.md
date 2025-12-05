@@ -40,8 +40,8 @@
   * When a new parameter value is written to the setPrm port, the table in memory is updated, and the flag indicating a valid value is set.
   * PRM_SAVE_FILE command, it saves the entire table to the file, overwriting the old values. Unless the file is written, any parameter updates will be lost when the software is restarted.
     <img width="749" height="330" alt="image" src="https://github.com/user-attachments/assets/c15a4263-a7f5-4c26-be1c-455b2ca54f0c" />
-
-  * 
+* [Leonardo Command and Event Dictionary](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/docs/PrmDb.md)
+* [Leonardo Unit Test Ouput](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/test/ut/output/test.txt)
 
 
 
