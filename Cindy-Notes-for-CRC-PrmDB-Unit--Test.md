@@ -5,6 +5,7 @@
 * How to run Unit Tests: https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md (see "Run Tests" section)
 * https://fprime.jpl.nasa.gov/latest/docs/user-manual/overview/development-practice/#develop-ports-and-components  (see "Component Unit Testing")
 * [Svc::PrmDb Component](https://fprime.jpl.nasa.gov/latest/Svc/PrmDb/docs/sdd/#1-introduction)
+* [Leonardo's Svc::PrmDb Component documentation](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/docs/sdd.md)
 * Where to find macros and other methods used by the F' Unit Test Framework
   * Fw/Test/UnitTestAssert.hpp
   * Fw/Test/UnitTest.hpp - contains macros TEST_CASE(), REQUIREMENT(), and COMMENT() which all just print out print statements to stdout
@@ -32,6 +33,15 @@
     <img width="859" height="192" alt="image" src="https://github.com/user-attachments/assets/f9aa4a67-3eea-4508-8eb0-f87f443b52d4" />
 * clearDb method can be found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/Svc/PrmDb/PrmDbImpl.cpp
   <img width="597" height="206" alt="image" src="https://github.com/user-attachments/assets/b59d11aa-55bc-49d9-bb68-7f409a34f481" />
+* [Svc::PrmDb component](https://fprime.jpl.nasa.gov/latest/Svc/PrmDb/docs/sdd/#3-design)
+  * The Svc::PrmDb component stores parameter values in a table by parameter ID. 
+  * When the parameter file is read, the ID and serialized value are extracted and placed in the table
+  * If an error occurs during the file load, any entries not successfully loaded will return a status to the getPrm port of PARAM_INVALID will be returned, otherwise PARAM_OK.
+  * When a new parameter value is written to the setPrm port, the table in memory is updated, and the flag indicating a valid value is set.
+  * PRM_SAVE_FILE command, it saves the entire table to the file, overwriting the old values. Unless the file is written, any parameter updates will be lost when the software is restarted.
+    <img width="749" height="330" alt="image" src="https://github.com/user-attachments/assets/c15a4263-a7f5-4c26-be1c-455b2ca54f0c" />
+
+  * 
 
 
 
