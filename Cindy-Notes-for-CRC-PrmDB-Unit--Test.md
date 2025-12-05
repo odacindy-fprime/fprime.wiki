@@ -42,6 +42,16 @@
     <img width="749" height="330" alt="image" src="https://github.com/user-attachments/assets/c15a4263-a7f5-4c26-be1c-455b2ca54f0c" />
 * [Leonardo Command and Event Dictionary](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/docs/PrmDb.md)
 * [Leonardo Unit Test Ouput](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/test/ut/output/test.txt)
+* PrmDbTester.cpp 
+  * this->invoke_to_setPrm(0, id, pBuff);  
+    * /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Fw/Prm/PrmSetPortAc.hpp
+      <img width="287" height="170" alt="image" src="https://github.com/user-attachments/assets/f5360bb3-eb14-4488-bce2-fe58dbeedcda" />
+    * So invoke_to_setPrm() sends a message to the PrmDb component which includes the param ID and the serialized param buffer
+    
+
+
+  
+
 
 
 
