@@ -44,10 +44,10 @@
 * [Leonardo Unit Test Ouput](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/test/ut/output/test.txt)
 * PrmDbTester.cpp 
   * ------------------------------------------------------------------------------------------------------
-  * set val = 0x10; and id = 0x21;
+  * set val = 0x10; and id = 0x21;  stat = pBuff.serializeFrom(val); which  sets  pBuff to  contain the value in val.
   * set REQUIREMENT  ID to PDB=003 
     <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/60fc25d6-c7d0-4c63-9e8a-4c40656fdeef" />
-  * this->invoke_to_setPrm(0, id, pBuff);  
+  * this->invoke_to_setPrm(0, id, pBuff);  //  which sets the param DB to  have an  event with param ID  0x10  and value  0x10.
     * /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Fw/Prm/PrmSetPortAc.hpp
       <img width="287" height="170" alt="image" src="https://github.com/user-attachments/assets/f5360bb3-eb14-4488-bce2-fe58dbeedcda" />
     * line 46, invoke_to_setPrm() sends a message to the PrmDb component which includes the param ID and the serialized param buffer
@@ -67,19 +67,22 @@
         *  CMD_PRM_LOAD_FILE: handle PRM_LOAD_FILE  command
           * calls PRM_LOAD_FILE_cmdHandler(_opCode,  _cmdSeq, fileName, merge) in (found in Svc/PrmDb/PrmDbImpl.cpp)
         * CMD_PRM_COMMIT_STAGED: handle  PRM_COMMIT_STAGED command
+  * ASSERT_EVENTS_SIZE(1);            says there is one param event
+    ASSERT_EVENTS_PrmIdAdded_SIZE(1); says that the  size  is  1
+    ASSERT_EVENTS_PrmIdAdded(0, id);  says the event has the param ID specified by id
   * ------------------------------------------------------------------------------------------------------
-  * print out REQUIREMENT ID PDB-002:  
+  * line 59,  print out REQUIREMENT ID PDB-002:  
     <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/87faabb2-021b-41bd-8a88-181932fe8093" />
-      * invoke_to_getPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
+      * line 63 invoke_to_getPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
          <img width="532" height="318" alt="image" src="https://github.com/user-attachments/assets/30a13c55-2a39-4116-946d-aed6cfee8245" />
          * calls m_to_getPrm([portNum].invoke(id,  val); to get the parameter from the port connected to getPrm
-      * update the value to 0x15;  invoke_to_setPrm(0, id,  pBuff)   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
+         * this call basically retrieves the parameter with the given  param  ID  (id=0x21)  and  puts  it  into pBuff
+         * line 65, then  we pBuff.deserializeTo(testVal);  // which  puts the contents  of pBuff (which  was retrived from the param database  over the  port and  puts  the value into the variable, testVal.  Note the param ID is still 0x21, and the new value of testVal is 0x10 
+      * line 70, update the value to 0x15;  
+      * line  73  pBuff.serializeFrom(val), but the value of val, which is currently 0x15 into pBuf.
+      * line 79, invoke_to_setPrm(0, id,  pBuff)   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
         *  which sends the prm to the param database, then  dispatches the message
-      * m_impl.doDispatch() which  dispatches the message   
-      * next set testVal  = 0;      invoke_to_getPrm(0,id, pBuff) 
-      * add  a  new entry  (id = 0x25, val  = 0x30); invoke_to_setPrm(), do_dispatch()
-        <img width="1148" height="273" alt="image" src="https://github.com/user-attachments/assets/d7b256ec-7fca-4500-9f78-cd13c96c3e7a" />
-
+        * in this case,  it puts the value 0x15 into pBuf (line 73 ,  then calls line 79 invoke_to_setPrm(0, id, pBuff) where param  id is 0x21, and pBuf contains the  serialized value  of 0x15, and  puts the value into the param database
  
 
 
