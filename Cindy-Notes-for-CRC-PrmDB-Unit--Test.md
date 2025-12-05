@@ -43,6 +43,7 @@
 * [Leonardo Command and Event Dictionary](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/docs/PrmDb.md)
 * [Leonardo Unit Test Ouput](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/test/ut/output/test.txt)
 * PrmDbTester.cpp 
+  * ------------------------------------------------------------------------------------------------------
   * set val = 0x10; and id = 0x21;
   * set REQUIREMENT  ID to PDB=003 
     <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/60fc25d6-c7d0-4c63-9e8a-4c40656fdeef" />
@@ -66,19 +67,20 @@
         *  CMD_PRM_LOAD_FILE: handle PRM_LOAD_FILE  command
           * calls PRM_LOAD_FILE_cmdHandler(_opCode,  _cmdSeq, fileName, merge) in (found in Svc/PrmDb/PrmDbImpl.cpp)
         * CMD_PRM_COMMIT_STAGED: handle  PRM_COMMIT_STAGED command
-
+  * ------------------------------------------------------------------------------------------------------
   * print out REQUIREMENT ID PDB-002:  
     <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/87faabb2-021b-41bd-8a88-181932fe8093" />
       * invoke_to_getPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
          <img width="532" height="318" alt="image" src="https://github.com/user-attachments/assets/30a13c55-2a39-4116-946d-aed6cfee8245" />
          * calls m_to_getPrm([portNum].invoke(id,  val); to get the parameter from the port connected to getPrm
-      * update  the value to 0x25;
-      * invoke_to_setPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
+      * update the value to 0x15;  invoke_to_setPrm(0, id,  pBuff)   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
         *  which sends the prm to the param database, then  dispatches the message
-      * m_impl.doDispatch() which  dispatches the message
-<img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/634cd55b-ecbe-41f5-a125-df1453457a24" />
+      * m_impl.doDispatch() which  dispatches the message   
+      * next set testVal  = 0;      invoke_to_getPrm(0,id, pBuff) 
+      * add  a  new entry  (id = 0x25, val  = 0x30); invoke_to_setPrm(), do_dispatch()
+        <img width="1148" height="273" alt="image" src="https://github.com/user-attachments/assets/d7b256ec-7fca-4500-9f78-cd13c96c3e7a" />
 
-invoke_to_getPrm()
+ 
 
 
    
