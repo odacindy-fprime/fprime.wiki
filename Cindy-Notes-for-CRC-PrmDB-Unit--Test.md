@@ -65,8 +65,9 @@
         *  CMD_PRM_LOAD_FILE: handle PRM_LOAD_FILE  command
           * calls PRM_LOAD_FILE_cmdHandler(_opCode,  _cmdSeq, fileName, merge) in (found in Svc/PrmDb/PrmDbImpl.cpp)
         * CMD_PRM_COMMIT_STAGED: handle  PRM_COMMIT_STAGED command
-      * print out REQUIREMENT ID PDB-003:  
-        <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/3e386151-35bf-48a7-b3ad-2e204cb3d2f5" />
+
+  * print out REQUIREMENT ID PDB-002:  
+    <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/3e386151-35bf-48a7-b3ad-2e204cb3d2f5" />
 
       * invoke_to_getPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
          <img width="532" height="318" alt="image" src="https://github.com/user-attachments/assets/30a13c55-2a39-4116-946d-aed6cfee8245" />
