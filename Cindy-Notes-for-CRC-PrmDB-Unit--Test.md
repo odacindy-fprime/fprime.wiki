@@ -43,14 +43,43 @@
 * [Leonardo Command and Event Dictionary](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/docs/PrmDb.md)
 * [Leonardo Unit Test Ouput](https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/blob/devel/Svc/PrmDb/test/ut/output/test.txt)
 * PrmDbTester.cpp 
+  * set REQUIREMENT  ID to PDB=003
+    <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/634cd55b-ecbe-41f5-a125-df1453457a24" />
   * this->invoke_to_setPrm(0, id, pBuff);  
     * /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Fw/Prm/PrmSetPortAc.hpp
       <img width="287" height="170" alt="image" src="https://github.com/user-attachments/assets/f5360bb3-eb14-4488-bce2-fe58dbeedcda" />
-    * So invoke_to_setPrm() sends a message to the PrmDb component which includes the param ID and the serialized param buffer
+    * line 46, invoke_to_setPrm() sends a message to the PrmDb component which includes the param ID and the serialized param buffer
   * this->m_impl.doDispatch();
     * /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb
 /PrmDbComponentAc.cpp
+    * doDispatch() 
+      * receives msg from the (BLOCKING) queue, then de-serializes the message
+      * gets the msgType
+        * PRMDB_COMPONENT_EXIT: returns MSG_DISPATCH_EXIST
+        * PINGIN_PING: This case handles asych input port pingIn by calling the pingIn_handler(portNum, key) of the DpCatalog class. 
+        * SETPRM_PRMSET: handles asynch input port setPrm by calling  the setPrm_handler(portNum, id, val) in PrmDbImpl.cpp
+          * setPrm_handler() - rejects param updates during non-idle file load states, updates the param in the active database, and issues EVR
+          <img width="805" height="356" alt="image" src="https://github.com/user-attachments/assets/6f5c5192-dca0-4567-848c-840aac61c2e4" />
+        * CMD_PRM_SAVE_FILE: handle PRM_SAVE_FILE command
+          *  calls PRM_SAVE_FILE_cmdHandler(_opCode, _cmdSeq)  (found in Svc/PrmDb/PrmDbImpl.cpp)
+        *  CMD_PRM_LOAD_FILE: handle PRM_LOAD_FILE  command
+          * calls PRM_LOAD_FILE_cmdHandler(_opCode,  _cmdSeq, fileName, merge) in (found in Svc/PrmDb/PrmDbImpl.cpp)
+        * CMD_PRM_COMMIT_STAGED: handle  PRM_COMMIT_STAGED command
+      * print out REQUIREMENT ID PDB-003:  
+        <img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/3e386151-35bf-48a7-b3ad-2e204cb3d2f5" />
 
+      * invoke_to_getPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
+         <img width="532" height="318" alt="image" src="https://github.com/user-attachments/assets/30a13c55-2a39-4116-946d-aed6cfee8245" />
+         * calls m_to_getPrm([portNum].invoke(id,  val); to get the parameter from the port connected to getPrm
+      * invoke_to_setPrm()   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
+        *  which sends the prm to the param database, then  dispatches the message
+      * 
+<img width="752" height="79" alt="image" src="https://github.com/user-attachments/assets/634cd55b-ecbe-41f5-a125-df1453457a24" />
+
+invoke_to_getPrm()
+
+
+   
 
     
 
