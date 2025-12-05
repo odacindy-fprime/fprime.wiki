@@ -30,6 +30,9 @@
 * Where to find PrmDbGTestBase.hpp and cpp  and PrmDbgTesterBase.hpp and cpp
   * /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb
     <img width="859" height="192" alt="image" src="https://github.com/user-attachments/assets/f9aa4a67-3eea-4508-8eb0-f87f443b52d4" />
+* clearDb method can be found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/Svc/PrmDb/PrmDbImpl.cpp
+  <img width="597" height="206" alt="image" src="https://github.com/user-attachments/assets/b59d11aa-55bc-49d9-bb68-7f409a34f481" />
+
 
 
 
