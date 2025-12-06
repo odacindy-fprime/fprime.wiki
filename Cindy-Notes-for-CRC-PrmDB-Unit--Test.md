@@ -100,11 +100,13 @@
       * So we can just corrupt that file.
       * line 173, the param DB has a bunch of entries, but  for our purposes, we can just use the invoke_getPrm() to get the entry  corresponding to a given param ID.
         <img width="774" height="453" alt="image" src="https://github.com/user-attachments/assets/6c8de40f-195f-45f9-af41-29e2daca2785" />
-
+      * line 251, compute CRC and write it to paramFile
   * line 365: PrmDbImpl::PrmLoadStatus PrmDbImpl::readParamFileImpl(const Fw::StringBase& fileName, PrmDbType dbType)   
     * which reads the fileCrc*
   * IMPORTANT!!!Look at PrmDbImpl.hpp for a list of the port and command handlers
     * readParmFileImpl(), getPrm_handler(), setPrm_handler(), updateAddPrmImpl(), PRM_SAVE_FILE_cmdHandler, PRM_LOAD_FILE_cmdHandler, etc. etc.
+
+
 * Look at other F' components with CRC's
   *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
     FpySequencerTester ::FpySequencerTester()
