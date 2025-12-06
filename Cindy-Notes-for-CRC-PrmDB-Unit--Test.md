@@ -103,6 +103,8 @@
 
   * line 365: PrmDbImpl::PrmLoadStatus PrmDbImpl::readParamFileImpl(const Fw::StringBase& fileName, PrmDbType dbType)   
     * which reads the fileCrc*
+  * IMPORTANT!!!Look at PrmDbImpl.hpp for a list of the port and command handlers
+    * readParmFileImpl(), getPrm_handler(), setPrm_handler(), updateAddPrmImpl(), PRM_SAVE_FILE_cmdHandler, PRM_LOAD_FILE_cmdHandler, etc. etc.
 * Look at other F' components with CRC's
   *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
     FpySequencerTester ::FpySequencerTester()
