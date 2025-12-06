@@ -96,10 +96,14 @@
   * line 133: void PrmDbImpl::PRM_SAVE_FILE_cmdHandler(FwOpcodeType opCode, U32 cmdSeq) 
     * line 283, which writes a CRC
     * paramFile is just an Os::File
+    * placeholder for CRC see line 156 of PrmDbImpl.cpp, which  is written at the beginning of the file.
+      * So we can just corrupt that file.
+      * line 173, the param DB has a bunch of entries, but  for our purposes, we can just use the invoke_getPrm() to get the entry  corresponding to a given param ID.
   * line 365: PrmDbImpl::PrmLoadStatus PrmDbImpl::readParamFileImpl(const Fw::StringBase& fileName, PrmDbType dbType)   
     * which reads the fileCrc*
 * Look at other F' components with CRC's
-  *  FpySequencerTester ::FpySequencerTester()
+  *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
+    FpySequencerTester ::FpySequencerTester()
     : FpySequencerGTestBase("FpySequencerTester", FpySequencerTester::MAX_HISTORY_SIZE),
       cmp("FpySequencer"),
       component(cmp) {
