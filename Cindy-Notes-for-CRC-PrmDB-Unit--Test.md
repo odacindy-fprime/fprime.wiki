@@ -92,11 +92,22 @@
       * GTestBase.hpp:94:#define ASSERT_EVENTS_PrmFileBadCrc(index, _read, _comp) 
 
 * Need to figure out what new methods that I added to PrmDbImpl.cpp
-  * computeCrc() -  which computes a CRC given a 
+  * computeCrc() -  which computes a CRC given a buffera and a size
   * line 133: void PrmDbImpl::PRM_SAVE_FILE_cmdHandler(FwOpcodeType opCode, U32 cmdSeq) 
     * line 283, which writes a CRC
+    * paramFile is just an Os::File
   * line 365: PrmDbImpl::PrmLoadStatus PrmDbImpl::readParamFileImpl(const Fw::StringBase& fileName, PrmDbType dbType)   
-    * which reads the fileCrc
+    * which reads the fileCrc*
+* Look at other F' components with CRC's
+  *  FpySequencerTester ::FpySequencerTester()
+    : FpySequencerGTestBase("FpySequencerTester", FpySequencerTester::MAX_HISTORY_SIZE),
+      cmp("FpySequencer"),
+      component(cmp) {
+    this->connectPorts();
+    this->initComponents();
+    clearSeq();
+}
+
 [CRC-UT-references.txt](https://github.com/user-attachments/files/23972813/CRC-UT-references.txt)
 
 
