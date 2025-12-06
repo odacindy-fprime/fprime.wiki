@@ -83,6 +83,26 @@
       * line 79, invoke_to_setPrm(0, id,  pBuff)   defined in PrmDbTesterBase  found in /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbTesterBase.cpp
         *  which sends the prm to the param database, then  dispatches the message
         * in this case,  it puts the value 0x15 into pBuf (line 73 ,  then calls line 79 invoke_to_setPrm(0, id, pBuff) where param  id is 0x21, and pBuf contains the  serialized value  of 0x15, and  puts the value into the param database
+
+* Leonardo: /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/leonardo-for-crc-prmDb-issue-4270-reference/leonardo-fsw/Svc/PrmDb/test/ut
+  * GTestBase.cpp contains;
+    * assertEvents_PrmFileBadCrc_size 
+      * GTestBase.hpp:91:#define ASSERT_EVENTS_PrmFileBadCrc_SIZE(size) 
+    * assertEvents_PrmFileBadCrc
+      * GTestBase.hpp:94:#define ASSERT_EVENTS_PrmFileBadCrc(index, _read, _comp) 
+
+* Need to figure out what new methods that I added to PrmDbImpl.cpp
+  * computeCrc() -  which computes a CRC given a 
+  * line 133: void PrmDbImpl::PRM_SAVE_FILE_cmdHandler(FwOpcodeType opCode, U32 cmdSeq) 
+    * line 283, which writes a CRC
+  * line 365: PrmDbImpl::PrmLoadStatus PrmDbImpl::readParamFileImpl(const Fw::StringBase& fileName, PrmDbType dbType)   
+    * which reads the fileCrc
+[CRC-UT-references.txt](https://github.com/user-attachments/files/23972813/CRC-UT-references.txt)
+
+
+
+ 
+
  
 
 
