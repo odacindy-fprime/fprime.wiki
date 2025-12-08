@@ -115,6 +115,11 @@
 * https://github.jpl.nasa.gov/FPRIME/fprime-sw/blob/devel/docs/Tutorials/GettingStarted/Tutorial.md8 https://www.google.com/search?q=how+to+debug+testmain+vscode+unit+test+fprime&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifM7lXKYuCcvVgaeuNufQjIrkPQ5JQ%3A1765154466900&ei=oh42adbVNrzOkPIPmPWt-QQ&ved=0ahUKEwjWruTn4KyRAxU8J0QIHZh6K08Q4dUDCBE&uact=5&oq=how+to+debug+testmain+vscode+unit+test+fprime&gs_lp=Egxnd3Mtd2l6LXNlcnAiLWhvdyB0byBkZWJ1ZyB0ZXN0bWFpbiB2c2NvZGUgdW5pdCB0ZXN0IGZwcmltZTIHECMYsAIYJzIFEAAY7wUyBRAAGO8FMggQABiJBRiiBDIIEAAYiQUYogRIl6YBUNogWMJ-cAF4AZABAJgBdKAB7AyqAQQyMC4xuAEDyAEA-AEBmAIWoAK6DcICChAAGEcY1gQYsAPCAggQABiABBiiBJgDAIgGAZAGCJIHBDIxLjGgB46HAbIHBDIwLjG4B7MNwgcGMC4yMS4xyAcygAgB&sclient=gws-wiz-serp
 *  NOTE: when implementing computeCrc on line 134 of PrmDbImpl.cpp, I didn't know what types to set things to, so then I looked at Svc/CmdSequencer/FPrimeSequence.cpp, line 25 update() for an example of how they did their CRC
 * Why is mine built for Darwin instead of linux????
+* runNominalLoadFile() calls runNominalSaveFile(), which calls runNominalSaveFile() which calls runNominalPopulate() in PrmDbTester.cpp.
+  * Added print statement in runNominalPopulate() and confirmed it gets to the end
+  * Added another print statement to the end of runNominalSaveFile() to see what happens.
+* Log  files: /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/Testing/Temporary
+
 
 * Look at other F' components with CRC's
   *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
@@ -131,7 +136,11 @@
 
 
 
- 
+ # Questions
+* why do we build for Darwin instead of linux?
+* where are the paramFiles kept?   e.g.,  my TestFile.prm?
+* how do I debug my unit test?
+
 
  
 
