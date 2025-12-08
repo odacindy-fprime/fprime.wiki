@@ -110,6 +110,7 @@
 ](https://sourceware.org/gdb/wiki/PermissionsDarwin)  see discussion in Teams. https://teams.microsoft.com/l/chat/19:a7bb05e6-8d74-44a6-bc9f-9577768b8415_e78a8c60-3f5c-4de1-aa6f-c47ccaae83cb@unq.gbl.spaces/conversations?context=%7B%22contextType%22%3A%22chat%22%7D
 
 * Also look here for some vscode FPP Troubleshooting https://github.com/fprime-community/vscode-fpp
+* [fprime unit-testing in vscode](https://www.google.com/search?q=debug+vscode+fprime+unit+test+example&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifOp1VL5D9AUvW0nJTHUXA2BNL0PUQ%3A1765153349734&ei=RRo2abrNLNPbkPIP_MOr8Ak&oq=debug+vscode+fprime+unit+test&gs_lp=Egxnd3Mtd2l6LXNlcnAiHWRlYnVnIHZzY29kZSBmcHJpbWUgdW5pdCB0ZXN0KgIIAjIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigAUi6aVDIJVjwLnACeAGQAQCYAVWgAZwFqgEBObgBAcgBAPgBAZgCC6ACwQXCAgoQABhHGNYEGLADwgIHECMYsAIYJ8ICBRAAGO8FwgIIEAAYiQUYogSYAwCIBgGQBgiSBwIxMaAHyB-yBwE5uAe2BcIHBTEuNy4zyAcWgAgB&sclient=gws-wiz-serp)
 
 * Look at other F' components with CRC's
   *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
