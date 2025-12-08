@@ -112,7 +112,8 @@
 * Also look here for some vscode FPP Troubleshooting https://github.com/fprime-community/vscode-fpp
 * [fprime unit-testing in vscode](https://www.google.com/search?q=debug+vscode+fprime+unit+test+example&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifOp1VL5D9AUvW0nJTHUXA2BNL0PUQ%3A1765153349734&ei=RRo2abrNLNPbkPIP_MOr8Ak&oq=debug+vscode+fprime+unit+test&gs_lp=Egxnd3Mtd2l6LXNlcnAiHWRlYnVnIHZzY29kZSBmcHJpbWUgdW5pdCB0ZXN0KgIIAjIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigAUi6aVDIJVjwLnACeAGQAQCYAVWgAZwFqgEBObgBAcgBAPgBAZgCC6ACwQXCAgoQABhHGNYEGLADwgIHECMYsAIYJ8ICBRAAGO8FwgIIEAAYiQUYogSYAwCIBgGQBgiSBwIxMaAHyB-yBwE5uAe2BcIHBTEuNy4zyAcWgAgB&sclient=gws-wiz-serp)
 * [Intellisense in vscode](https://github.com/nasa/fprime/discussions/2807)
-* https://github.jpl.nasa.gov/FPRIME/fprime-sw/blob/devel/docs/Tutorials/GettingStarted/Tutorial.md
+* https://github.jpl.nasa.gov/FPRIME/fprime-sw/blob/devel/docs/Tutorials/GettingStarted/Tutorial.md8 https://www.google.com/search?q=how+to+debug+testmain+vscode+unit+test+fprime&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifM7lXKYuCcvVgaeuNufQjIrkPQ5JQ%3A1765154466900&ei=oh42adbVNrzOkPIPmPWt-QQ&ved=0ahUKEwjWruTn4KyRAxU8J0QIHZh6K08Q4dUDCBE&uact=5&oq=how+to+debug+testmain+vscode+unit+test+fprime&gs_lp=Egxnd3Mtd2l6LXNlcnAiLWhvdyB0byBkZWJ1ZyB0ZXN0bWFpbiB2c2NvZGUgdW5pdCB0ZXN0IGZwcmltZTIHECMYsAIYJzIFEAAY7wUyBRAAGO8FMggQABiJBRiiBDIIEAAYiQUYogRIl6YBUNogWMJ-cAF4AZABAJgBdKAB7AyqAQQyMC4xuAEDyAEA-AEBmAIWoAK6DcICChAAGEcY1gQYsAPCAggQABiABBiiBJgDAIgGAZAGCJIHBDIxLjGgB46HAbIHBDIwLjG4B7MNwgcGMC4yMS4xyAcygAgB&sclient=gws-wiz-serp
+
 * Look at other F' components with CRC's
   *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
     FpySequencerTester ::FpySequencerTester()
