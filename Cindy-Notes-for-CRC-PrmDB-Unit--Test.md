@@ -142,13 +142,14 @@
 [CRC-UT-references.txt](https://github.com/user-attachments/files/23972813/CRC-UT-references.txt)
 
 # How to set up vscode for building and running Unit Tests
-* Click on the triangel with a tool in it on the leftmost panel
-  <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
+* Click on the triangle with a tool in it on the leftmost panel
+     <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
 * next on the panel to the right of the leftmost panel, Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: (1) release (standard flight build) (2) debug (flight build with debug symbols on), and (3) debug UT (builds unit tests along with building the other things.
-  * NOTE: you won't see the 3 build types if you already selected on previously, so if you want to see it, click on the pencil next to the build type in the line underneath "Configure" and you will see the choices. 
-    <img width="606" height="139" alt="image" src="https://github.com/user-attachments/assets/3168f1e8-310f-4b2e-b50c-bd3ee0ca2bd7" />
+     <img width="405" height="670" alt="image" src="https://github.com/user-attachments/assets/0a19e260-9b07-4c8a-8bd8-12f8a2966d63" />
 
-<img width="405" height="670" alt="image" src="https://github.com/user-attachments/assets/0a19e260-9b07-4c8a-8bd8-12f8a2966d63" />
+  * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types, click on the pencil next to the build type in the line underneath "Configure" and you will see the choices. 
+     <img width="606" height="139" alt="image" src="https://github.com/user-attachments/assets/3168f1e8-310f-4b2e-b50c-bd3ee0ca2bd7" />
+
 
 
 
