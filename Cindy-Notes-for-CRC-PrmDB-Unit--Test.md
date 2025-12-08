@@ -106,6 +106,10 @@
     * which reads the fileCrc*
   * IMPORTANT!!!Look at PrmDbImpl.hpp for a list of the port and command handlers
     * readParmFileImpl(), getPrm_handler(), setPrm_handler(), updateAddPrmImpl(), PRM_SAVE_FILE_cmdHandler, PRM_LOAD_FILE_cmdHandler, etc. etc.
+
+
+
+#-----------------------------------------------------------------------
 * IMPORTANT!!! When I was trying to run the debugger for the unit testing, it was complaining about GDB not having a certificate, so I had to talk to 4-HELP, who pointed me to [
 ](https://sourceware.org/gdb/wiki/PermissionsDarwin)  see discussion in Teams. https://teams.microsoft.com/l/chat/19:a7bb05e6-8d74-44a6-bc9f-9577768b8415_e78a8c60-3f5c-4de1-aa6f-c47ccaae83cb@unq.gbl.spaces/conversations?context=%7B%22contextType%22%3A%22chat%22%7D
 
@@ -132,7 +136,15 @@
     clearSeq();
 }
 
+#-----------------------------------------------------------------------
+
+
 [CRC-UT-references.txt](https://github.com/user-attachments/files/23972813/CRC-UT-references.txt)
+
+# How to set up vscode for building and running Unit Tests
+* 
+
+
 
 
 
