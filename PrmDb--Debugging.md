@@ -10,9 +10,12 @@
 
 # What does paramFile look like? 
 * crc placeholder = 0xFFFF FFFF size = 4 bytes
-* For each used database entry (see lin 175 of PrmDbImpl.cpp
+* For each used database entry (see line 175 of PrmDbImpl.cpp
   * PRMDB_ENTRY_DELIMITER=0xa5  size=1 bytes
-* * 
+  * recordSize (param ID plus  data) size=4
+  * param ID (size=4)
+  * param val (size=4)
+* final CRC
 
 
 
