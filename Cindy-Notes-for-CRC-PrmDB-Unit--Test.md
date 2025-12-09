@@ -142,6 +142,7 @@
 [CRC-UT-references.txt](https://github.com/user-attachments/files/23972813/CRC-UT-references.txt)
 
 # How to set up vscode for building and running Unit Tests
+* NOTE: This process is the configuration for vscode cmake plugin. The F' cmake system is written so it is consistent with the way vscode builds through cmake. So this is normal vscode project setup except for the presets which is F' specific and the targets which are specific to any project.   This strategy will create a launch.json file that will work for all your unit tests, so if you want to switch to another unit test, you just have to click on the debug "bug" on the orange bar
 * Click on the triangle with a tool in it on the leftmost panel
      <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
 * next on the panel to the right of the leftmost panel, Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: (1) release (standard flight build) (to run fsw without debug) (2) debug (flight build with debug symbols on) to run FSW with debug, and (3) debug UT (builds unit tests along with building the other things.) to run unit tests with debug
@@ -160,6 +161,9 @@
      <img width="408" height="29" alt="image" src="https://github.com/user-attachments/assets/f4a34d0e-d1cd-4718-936f-1b16469ffc41" />
   * the build icon to the right of the "Build", which is after the "Configure", which looks like a box of dots with an arrow pointing down into it
      <img width="408" height="70" alt="image" src="https://github.com/user-attachments/assets/f0a923cf-da8f-4def-8209-8e02e772dccc" />
+* Next hit the bug to the right of "Build" on the orange bar 
+     <img width="385" height="26" alt="image" src="https://github.com/user-attachments/assets/1eb88a17-f24c-4e83-aca0-bafd50bf5ee5" />
+
 
 
 
