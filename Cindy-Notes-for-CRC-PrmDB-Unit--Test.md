@@ -163,7 +163,7 @@
      <img width="408" height="29" alt="image" src="https://github.com/user-attachments/assets/f4a34d0e-d1cd-4718-936f-1b16469ffc41" />
   * the build icon to the right of the "Build", which is after the "Configure", which looks like a box of dots with an arrow pointing down into it
      <img width="408" height="70" alt="image" src="https://github.com/user-attachments/assets/f0a923cf-da8f-4def-8209-8e02e772dccc" />
-* Next hit the bug to the right of "Build" on the orange bar 
+* Next hit the bug to the right of "Build" on the orange bar,  which will prompt you to enter the Unit test that you want to debug and type in Svc_PrmDb_ut_exe in the selection box
      <img width="385" height="26" alt="image" src="https://github.com/user-attachments/assets/1eb88a17-f24c-4e83-aca0-bafd50bf5ee5" />
 
 
