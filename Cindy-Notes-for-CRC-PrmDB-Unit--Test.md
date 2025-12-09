@@ -145,7 +145,7 @@
 # Miscellaneous Unit Test Info and References that May or May not be useful
 #-----------------------------------------------------------------------
 * IMPORTANT!!! We don't need to make our own launch.json file since the process above in XXX creates the launch.json for us!!!
-* IMPORTANT!!! When I was trying to run the debugger for the unit testing, it was complaining about GDB not having a certificate
+* IMPORTANT!!! When I was trying to run the debugger for the unit testing, it was complaining about GDB not having a certificate.  But this may be a moot   point? since we use lldb  on MacOs?
   * Unexpected GDB output from command "-exec-run". Unable to find Mach task port for process-id 23919: (os/kern) failure (0x5). (please check gdb is codesigned - see taskgated(8)) 
     <img width="1239" height="539" alt="image" src="https://github.com/user-attachments/assets/3a7ca401-6d5a-4e96-a0be-638c8689d239" />
 
