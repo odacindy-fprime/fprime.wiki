@@ -145,7 +145,11 @@
 # Miscellaneous Unit Test Info and References that May or May not be useful
 #-----------------------------------------------------------------------
 * IMPORTANT!!! We don't need to make our own launch.json file since the process above in XXX creates the launch.json for us!!!
-* IMPORTANT!!! When I was trying to run the debugger for the unit testing, it was complaining about GDB not having a certificate, so I had to talk to 4-HELP, who pointed me to [
+* IMPORTANT!!! When I was trying to run the debugger for the unit testing, it was complaining about GDB not having a certificate
+  * Unexpected GDB output from command "-exec-run". Unable to find Mach task port for process-id 23919: (os/kern) failure (0x5). (please check gdb is codesigned - see taskgated(8)) 
+    <img width="1239" height="539" alt="image" src="https://github.com/user-attachments/assets/3a7ca401-6d5a-4e96-a0be-638c8689d239" />
+
+* so I had to talk to 4-HELP, who pointed me to [
 ](https://sourceware.org/gdb/wiki/PermissionsDarwin)  see discussion in Teams. https://teams.microsoft.com/l/chat/19:a7bb05e6-8d74-44a6-bc9f-9577768b8415_e78a8c60-3f5c-4de1-aa6f-c47ccaae83cb@unq.gbl.spaces/conversations?context=%7B%22contextType%22%3A%22chat%22%7D
 
 * Also look here for some vscode FPP Troubleshooting https://github.com/fprime-community/vscode-fpp
