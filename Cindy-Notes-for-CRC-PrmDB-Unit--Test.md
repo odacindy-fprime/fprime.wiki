@@ -109,34 +109,6 @@
 
 
 
-#-----------------------------------------------------------------------
-* IMPORTANT!!! When I was trying to run the debugger for the unit testing, it was complaining about GDB not having a certificate, so I had to talk to 4-HELP, who pointed me to [
-](https://sourceware.org/gdb/wiki/PermissionsDarwin)  see discussion in Teams. https://teams.microsoft.com/l/chat/19:a7bb05e6-8d74-44a6-bc9f-9577768b8415_e78a8c60-3f5c-4de1-aa6f-c47ccaae83cb@unq.gbl.spaces/conversations?context=%7B%22contextType%22%3A%22chat%22%7D
-
-* Also look here for some vscode FPP Troubleshooting https://github.com/fprime-community/vscode-fpp
-* [fprime unit-testing in vscode](https://www.google.com/search?q=debug+vscode+fprime+unit+test+example&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifOp1VL5D9AUvW0nJTHUXA2BNL0PUQ%3A1765153349734&ei=RRo2abrNLNPbkPIP_MOr8Ak&oq=debug+vscode+fprime+unit+test&gs_lp=Egxnd3Mtd2l6LXNlcnAiHWRlYnVnIHZzY29kZSBmcHJpbWUgdW5pdCB0ZXN0KgIIAjIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigAUi6aVDIJVjwLnACeAGQAQCYAVWgAZwFqgEBObgBAcgBAPgBAZgCC6ACwQXCAgoQABhHGNYEGLADwgIHECMYsAIYJ8ICBRAAGO8FwgIIEAAYiQUYogSYAwCIBgGQBgiSBwIxMaAHyB-yBwE5uAe2BcIHBTEuNy4zyAcWgAgB&sclient=gws-wiz-serp)
-* [Intellisense in vscode](https://github.com/nasa/fprime/discussions/2807)
-* https://github.jpl.nasa.gov/FPRIME/fprime-sw/blob/devel/docs/Tutorials/GettingStarted/Tutorial.md8 https://www.google.com/search?q=how+to+debug+testmain+vscode+unit+test+fprime&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifM7lXKYuCcvVgaeuNufQjIrkPQ5JQ%3A1765154466900&ei=oh42adbVNrzOkPIPmPWt-QQ&ved=0ahUKEwjWruTn4KyRAxU8J0QIHZh6K08Q4dUDCBE&uact=5&oq=how+to+debug+testmain+vscode+unit+test+fprime&gs_lp=Egxnd3Mtd2l6LXNlcnAiLWhvdyB0byBkZWJ1ZyB0ZXN0bWFpbiB2c2NvZGUgdW5pdCB0ZXN0IGZwcmltZTIHECMYsAIYJzIFEAAY7wUyBRAAGO8FMggQABiJBRiiBDIIEAAYiQUYogRIl6YBUNogWMJ-cAF4AZABAJgBdKAB7AyqAQQyMC4xuAEDyAEA-AEBmAIWoAK6DcICChAAGEcY1gQYsAPCAggQABiABBiiBJgDAIgGAZAGCJIHBDIxLjGgB46HAbIHBDIwLjG4B7MNwgcGMC4yMS4xyAcygAgB&sclient=gws-wiz-serp
-*  NOTE: when implementing computeCrc on line 134 of PrmDbImpl.cpp, I didn't know what types to set things to, so then I looked at Svc/CmdSequencer/FPrimeSequence.cpp, line 25 update() for an example of how they did their CRC
-* Why is mine built for Darwin instead of linux????
-* runNominalLoadFile() calls runNominalSaveFile(), which calls runNominalSaveFile() which calls runNominalPopulate() in PrmDbTester.cpp.
-  * Added print statement in runNominalPopulate() and confirmed it gets to the end
-  * Added another print statement to the end of runNominalSaveFile() to see what happens.
-* Log  files: /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/Testing/Temporary
-
-
-* Look at other F' components with CRC's
-  *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
-    FpySequencerTester ::FpySequencerTester()
-    : FpySequencerGTestBase("FpySequencerTester", FpySequencerTester::MAX_HISTORY_SIZE),
-      cmp("FpySequencer"),
-      component(cmp) {
-    this->connectPorts();
-    this->initComponents();
-    clearSeq();
-}
-
-#-----------------------------------------------------------------------
 
 
 [CRC-UT-references.txt](https://github.com/user-attachments/files/23972813/CRC-UT-references.txt)
@@ -168,5 +140,34 @@
 
 
 
+# Miscellaneous Unit Test Info and References that May or May not be useful
+#-----------------------------------------------------------------------
+* IMPORTANT!!! We don't need to make our own launch.json file since the process above in XXX creates the launch.json for us!!!
+* IMPORTANT!!! When I was trying to run the debugger for the unit testing, it was complaining about GDB not having a certificate, so I had to talk to 4-HELP, who pointed me to [
+](https://sourceware.org/gdb/wiki/PermissionsDarwin)  see discussion in Teams. https://teams.microsoft.com/l/chat/19:a7bb05e6-8d74-44a6-bc9f-9577768b8415_e78a8c60-3f5c-4de1-aa6f-c47ccaae83cb@unq.gbl.spaces/conversations?context=%7B%22contextType%22%3A%22chat%22%7D
 
+* Also look here for some vscode FPP Troubleshooting https://github.com/fprime-community/vscode-fpp
+* [fprime unit-testing in vscode](https://www.google.com/search?q=debug+vscode+fprime+unit+test+example&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifOp1VL5D9AUvW0nJTHUXA2BNL0PUQ%3A1765153349734&ei=RRo2abrNLNPbkPIP_MOr8Ak&oq=debug+vscode+fprime+unit+test&gs_lp=Egxnd3Mtd2l6LXNlcnAiHWRlYnVnIHZzY29kZSBmcHJpbWUgdW5pdCB0ZXN0KgIIAjIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigATIHECEYChigAUi6aVDIJVjwLnACeAGQAQCYAVWgAZwFqgEBObgBAcgBAPgBAZgCC6ACwQXCAgoQABhHGNYEGLADwgIHECMYsAIYJ8ICBRAAGO8FwgIIEAAYiQUYogSYAwCIBgGQBgiSBwIxMaAHyB-yBwE5uAe2BcIHBTEuNy4zyAcWgAgB&sclient=gws-wiz-serp)
+* [Intellisense in vscode](https://github.com/nasa/fprime/discussions/2807)
+* https://github.jpl.nasa.gov/FPRIME/fprime-sw/blob/devel/docs/Tutorials/GettingStarted/Tutorial.md8 https://www.google.com/search?q=how+to+debug+testmain+vscode+unit+test+fprime&sca_esv=59cc2cc6caa4e678&rlz=1C5GCCM_en&sxsrf=AE3TifM7lXKYuCcvVgaeuNufQjIrkPQ5JQ%3A1765154466900&ei=oh42adbVNrzOkPIPmPWt-QQ&ved=0ahUKEwjWruTn4KyRAxU8J0QIHZh6K08Q4dUDCBE&uact=5&oq=how+to+debug+testmain+vscode+unit+test+fprime&gs_lp=Egxnd3Mtd2l6LXNlcnAiLWhvdyB0byBkZWJ1ZyB0ZXN0bWFpbiB2c2NvZGUgdW5pdCB0ZXN0IGZwcmltZTIHECMYsAIYJzIFEAAY7wUyBRAAGO8FMggQABiJBRiiBDIIEAAYiQUYogRIl6YBUNogWMJ-cAF4AZABAJgBdKAB7AyqAQQyMC4xuAEDyAEA-AEBmAIWoAK6DcICChAAGEcY1gQYsAPCAggQABiABBiiBJgDAIgGAZAGCJIHBDIxLjGgB46HAbIHBDIwLjG4B7MNwgcGMC4yMS4xyAcygAgB&sclient=gws-wiz-serp
+*  NOTE: when implementing computeCrc on line 134 of PrmDbImpl.cpp, I didn't know what types to set things to, so then I looked at Svc/CmdSequencer/FPrimeSequence.cpp, line 25 update() for an example of how they did their CRC
+* Why is mine built for Darwin instead of linux????
+* runNominalLoadFile() calls runNominalSaveFile(), which calls runNominalSaveFile() which calls runNominalPopulate() in PrmDbTester.cpp.
+  * Added print statement in runNominalPopulate() and confirmed it gets to the end
+  * Added another print statement to the end of runNominalSaveFile() to see what happens.
+* Log  files: /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA/crc-prmDb/fprime/build-fprime-automatic-native-ut/Testing/Temporary
+
+
+* Look at other F' components with CRC's
+  *  IMPORTANT!!  cmp is an instance of the FpySequencer Class.
+    FpySequencerTester ::FpySequencerTester()
+    : FpySequencerGTestBase("FpySequencerTester", FpySequencerTester::MAX_HISTORY_SIZE),
+      cmp("FpySequencer"),
+      component(cmp) {
+    this->connectPorts();
+    this->initComponents();
+    clearSeq();
+}
+
+#-----------------------------------------------------------------------
 
