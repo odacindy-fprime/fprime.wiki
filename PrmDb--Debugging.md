@@ -8,6 +8,12 @@
 * NOTE: things seem to be written to StaticData::data which is in Os/Stub/test/File.cpp
     <img width="1719" height="660" alt="image" src="https://github.com/user-attachments/assets/52fb4822-7343-450c-8486-663e5927f328" />
 
+# What does paramFile look like? 
+* crc placeholder = 0xFFFF FFFF size = 4 bytes
+* For each used database entry (see lin 175 of PrmDbImpl.cpp
+  * PRMDB_ENTRY_DELIMITER=0xa5  size=1 bytes
+* * 
+
 
 
 
