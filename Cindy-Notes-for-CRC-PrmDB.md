@@ -65,6 +65,7 @@ Ticket: https://github.com/nasa/fprime/issues/4270
        * first commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c
        * second commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/631f4b906ce6da43ca4ddc46809932fb41f6c12b
        * third commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f
+       * merge into development https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/e048da5d10abd984230f695a9ddcd0789b547192
        * maybe? see git log 
          commit 4141d3475005c1bb47b9352e804cf9a65e5d8369
          Author: Gene <mereweth@jpl.nasa.gov>
