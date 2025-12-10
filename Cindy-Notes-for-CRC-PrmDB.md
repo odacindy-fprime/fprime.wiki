@@ -1,4 +1,5 @@
-* Ticket: https://github.com/nasa/fprime/issues/4270
+* Leonardo fprime - commit history around time of CRC PrmDB change https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commits/devel/?after=a056e335bddb14a1abfe419cfedc0784996f0de9+4829
+Ticket: https://github.com/nasa/fprime/issues/4270
 * Review  https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md
 * Follow instructions on https://nasa.github.io/fprime/INSTALL.html on how to install an existing project
   * cd /Users/coda/OneDrive - JPL/one-drive-SRL/FPRIME-INFRA
