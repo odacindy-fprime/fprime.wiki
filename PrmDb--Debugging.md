@@ -35,6 +35,7 @@
 * so when we return back to line 421 in PrmDbImpl.cpp, the paramFile.read() returns this->m_crcBuffer with the value of the delimiter = 0xa5
 * one line 428 of PrmDbImpl.cpp, we call computeCrc and pass it readSize = 30, and the computed crc is 0.
     <img width="1790" height="1141" alt="image" src="https://github.com/user-attachments/assets/3dca72e6-0e2f-4c80-ab18-e3dc8f2e16fe" />
+* note that the first time we gcall paramFile.read on line 421, it returns 30, the second time it returns 0, so we can jump out of the while loop on line 417 of PrmDbImpl.cpp
 
 [prmDb-PRM_SAVE_FILE_cmdHandler-unitTest-try2.txt](https://github.com/user-attachments/files/24066213/prmDb-PRM_SAVE_FILE_cmdHandler-unitTest-try2.txt)
 
