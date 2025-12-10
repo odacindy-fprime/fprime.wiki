@@ -11,6 +11,33 @@
     <img width="789" height="29" alt="image" src="https://github.com/user-attachments/assets/bf8d1a3b-8b39-4c8d-8328-e159217e6591" />
     <img width="792" height="317" alt="image" src="https://github.com/user-attachments/assets/e3ec6d03-8582-4259-ad2c-8168254ffa8d" />
     <img width="1063" height="631" alt="image" src="https://github.com/user-attachments/assets/4c38e509-f19f-4a63-9037-41b97c4099a5" />
+* NOTE: the NomainlfileSaveTest in PrmDbTestMain.cpp completes successfully, so we next go to runNominalSaveFile, which is PDB-004
+
+# PrmDbTester::runNominalSaveFile
+* PDB-004 The Svc::PrmDb component shall provide an interface to read parameter values 
+* runNominalSaveFile is called by TEST NominalFileSaveTest completed successfully and the CRC matched 
+    >>> hex(869768403)
+    '0x33d79cd3'
+
+# PrmDbTester::runNominalLoadFile
+* calls runNominalSaveFile()
+* PDB-001 The Svc::PrmDb component shall load parameter values from a file 
+* call the following in PrmDbTester::runNominalLoadFile()
+  * this->m_impl.readParamFile();  NOTE: this readParamFile() method is implmeneted in PrmDbImpl.cpp, line 58
+  * readParamFile() calls readParamFileImpl() on line 410
+* readParamFileImpl()
+   * fileName = "TestFile.prm"
+   * readSize for fileCrc is 4
+   * <img width="1898" height="1139" alt="image" src="https://github.com/user-attachments/assets/4dc4260c-ff10-4ff7-9372-cca104331f79" />
+   * We are in PrmDbTestFile::read() which calls this->Os::Stub::File::Test::TestFile::read(buffer, size, wait);
+     where buffer has some contents, size is 4
+     * Inside TestFile::read() in Os/Stub/test/File.cpp 
+       * after the memcpy line on line 108 of File.cpp, it copies things into buffer,
+   * In PrmDbImpl:readParamFileImpl() fileCrc is 0xffff ffff
+
+
+
+
 
 
 
