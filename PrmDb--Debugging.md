@@ -7,6 +7,10 @@
 * Note that the PRMDB_ENTRY_DELIMETER is 0xA5.
 * NOTE: things seem to be written to StaticData::data which is in Os/Stub/test/File.cpp
     <img width="1719" height="660" alt="image" src="https://github.com/user-attachments/assets/52fb4822-7343-450c-8486-663e5927f328" />
+* The failure occurs for PDB-001 because of the following. In particular the EVR on line 
+    <img width="792" height="317" alt="image" src="https://github.com/user-attachments/assets/e3ec6d03-8582-4259-ad2c-8168254ffa8d" />
+    <img width="1063" height="631" alt="image" src="https://github.com/user-attachments/assets/4c38e509-f19f-4a63-9037-41b97c4099a5" />
+
 
 # What does paramFile look like? 
 * crc placeholder = 0xFFFF FFFF size = 4 bytes
