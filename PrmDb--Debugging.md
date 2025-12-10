@@ -22,7 +22,8 @@
   * recordSize (param ID plus  data) size=4
   * param ID (size=4)
   * param val (size=4)
-* final CRC
+NOTE: numRecords = 2
+* final CRC, which replaces the crc placeholder above
 
 
 [prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt](https://github.com/user-attachments/files/24065667/prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt)
