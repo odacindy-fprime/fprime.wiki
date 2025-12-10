@@ -27,4 +27,14 @@
 
 [prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt](https://github.com/user-attachments/files/24065667/prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt)
 
+# Walk through readParamFileImpl() in PrmDbImpl.cpp
+* line 398 read the fileCrc  from the paramFile, which is 0xffff  ffff
+* line 411 readSize = 128
+* line 421, readfrom paramFile into this->m_crcBuffer
+* line 109 in File.pp TestFile::read() after the memcpy on line 108, buffer contains the delimiter 0xa5
+* so when we return back to line 421 in PrmDbImpl.cpp, the paramFile.read() returns this->m_crcBuffer with the value of the delimiter = 0xa5
+* one line 428 of PrmDbImpl.cpp, we call computeCrc and pass it readSize = 30, and the computed crc is 0.
+    <img width="1790" height="1141" alt="image" src="https://github.com/user-attachments/assets/3dca72e6-0e2f-4c80-ab18-e3dc8f2e16fe" />
+
+
 
