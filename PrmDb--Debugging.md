@@ -44,7 +44,42 @@
       *  stat = paramFile.write(reinterpret_cast<const U8*>(&crc), writeSize, Os::File::WaitType::WAIT);
 paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(const U8* buffer, FwSizeType& size, File::WaitType wait)  in File.cpp in Os/File.cpp    
          * File::write() calls this->m_delegate.write(buffer, size, wait) where this is the File class defined in Os/File.hpp
-           * here is the address of this 
+           * here is the address of "this" 0x00007ff7bfef2c20
+             <img width="1224" height="501" alt="image" src="https://github.com/user-attachments/assets/533e1313-a98c-4e89-8ceb-58ea76d1f3bf" />
+           * NOTE: there is an s_tester in PrmDbTester.cpp, which is set when we call setTester(), which is called when we instantiate PrmDbTester  address of s_tester 0x00007ff7bfefcbe0
+           * Now we are in TestFile::write() in File.cpp where we store things into StaticData::data
+             * if I use the debugger and type buffer, i can see that it contains the 0xffff ffff and that the writeSize is 4.
+             * and I can see that it writes the data into StaticData::data.writeResult + StaticData::data.pointer.  so in the debugger I can look at StaticData::data.writeResult and see that the placeholder CRC 0xffff ffff was written
+              <img width="1394" height="1187" alt="image" src="https://github.com/user-attachments/assets/f2437025-3598-4cc8-873f-0c7065022232" />
+             * this is what it looks like after the write of the placeholder CRC 
+               <img width="799" height="731" alt="image" src="https://github.com/user-attachments/assets/958174a0-8aed-4973-9556-6edc4b96b560" />
+    * Next we jump the the paramFile.write() for the file CRC on line 298 of PrmDbImpl.cpp in PRM_SAVE_FILE_cmdHandler()
+      * confirmed writeSize is 4 and crc is 869768403 = ''0x33d79cd3'
+      * calls File::write() in File.cpp in Os/File.cpp
+        * which calls this->m_delgate.write(buffer, size, wait)  where the address of this is 0x00007ff7bfef2c20, address of s_tester is same as above
+        * s_tester->m_io_data has the contents of the file 
+<img width="899" height="991" alt="image" src="https://github.com/user-attachments/assets/78e4f374-3840-4c56-8895-6d66a62e5f0c" />
+          * which now calls this->Os::Stb::File::Test::TestFile::write(buffere, size, wait)
+            * now we are in Os/Stub/test/File.cpp  TestFile::write(), where we are writing to StaticData::data
+            * so here are the contents of StaticData::data after the memcpy but before the update of the StaticData::data.pointer 
+              <img width="906" height="1091" alt="image" src="https://github.com/user-attachments/assets/32ca524e-9743-4395-981b-29ba15dfa412" />
+            *  NOTE: that the  data.pointer  should be 0 and NOT 30, otherwise, we are not writing the new CRC  to the correct location 
+               <img width="906" height="964" alt="image" src="https://github.com/user-attachments/assets/b7a1b736-721a-4562-b339-11e3136bcabe" />
+
+
+
+
+
+
+
+
+
+
+
+CINDY README!!! I think the issue is that I have to call the different parts of the save test in the TestMain!!!, so we have the same tester! i think?
+
+
+
 
 
 
