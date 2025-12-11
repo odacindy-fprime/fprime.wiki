@@ -14,6 +14,15 @@
 * NOTE: the NomainlfileSaveTest in PrmDbTestMain.cpp completes successfully, so we next go to runNominalSaveFile, which is PDB-004
 * NOTE: here  is where we can see the TestFile.prm data
     <img width="928" height="1139" alt="image" src="https://github.com/user-attachments/assets/e61e936e-507c-4073-ba5e-083987793b67" />
+* We are currently in PrmDbTester::PrmDbTestFile::write() where you can see that s_tester->m_io_data has the contents of the file and has the placeholder CRC, which will be soon be changed  to 0x3
+<img width="781" height="634" alt="image" src="https://github.com/user-attachments/assets/6e76e46a-b33c-4b64-88de-ad460d7126c0" />
+* the following is the paramFile.write for the placeholder crc 0xffff ffff on line 158 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
+    <img width="797" height="102" alt="image" src="https://github.com/user-attachments/assets/87eca0dd-7ae0-4a24-ace3-26cd1055474c" />
+* and the followign is the paramFile.write for the calculated file CRC on line 298 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
+<img width="958" height="290" alt="image" src="https://github.com/user-attachments/assets/a8c74113-9753-4270-b02a-b2abea22bc3f" />
+
+
+
 
 
 # PrmDbTester::runNominalSaveFile
