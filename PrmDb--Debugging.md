@@ -20,11 +20,13 @@
     <img width="797" height="102" alt="image" src="https://github.com/user-attachments/assets/87eca0dd-7ae0-4a24-ace3-26cd1055474c" />
 * and the followign is the paramFile.write for the calculated file CRC on line 298 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
 <img width="958" height="290" alt="image" src="https://github.com/user-attachments/assets/a8c74113-9753-4270-b02a-b2abea22bc3f" />
+
+
 * Start in PrmDbTester::runNominalSaveFile()
   * print out REQUIREMENT("PDB-004")
   * this->sendCmd_PRM_SAVE_FILE(0,12)
   * invoke() eventually switches on the opcode and calls compPtr->PRM_SAVE+FILE_cmdHandlerBase()  in build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb where opcodes are found in in build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbComponentAc.hpp
-    * <img width="1152" height="122" alt="image" src="https://github.com/user-attachments/assets/c0166afe-8c89-46fb-9b8f-626fc5f1e80b" />
+    <img width="1152" height="122" alt="image" src="https://github.com/user-attachments/assets/c0166afe-8c89-46fb-9b8f-626fc5f1e80b" />
   * then it calls "this->m_impl.doDispatch()" in "PrmDbTester::runNominalSaveFile()"
     * then it eventually calls "this->PRM_SAVE_FILE_cmdHandler(_opCode,m _cmdSeq)" in PrmDbComponentAc.cpp
   * now we are in PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
