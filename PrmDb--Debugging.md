@@ -12,6 +12,9 @@
     <img width="792" height="317" alt="image" src="https://github.com/user-attachments/assets/e3ec6d03-8582-4259-ad2c-8168254ffa8d" />
     <img width="1063" height="631" alt="image" src="https://github.com/user-attachments/assets/4c38e509-f19f-4a63-9037-41b97c4099a5" />
 * NOTE: the NomainlfileSaveTest in PrmDbTestMain.cpp completes successfully, so we next go to runNominalSaveFile, which is PDB-004
+* NOTE: here  is where we can see the TestFile.prm data
+    <img width="928" height="1139" alt="image" src="https://github.com/user-attachments/assets/e61e936e-507c-4073-ba5e-083987793b67" />
+
 
 # PrmDbTester::runNominalSaveFile
 * PDB-004 The Svc::PrmDb component shall provide an interface to read parameter values 
