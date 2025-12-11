@@ -37,7 +37,16 @@
         * inside this m_delegate.open(), we are in File.cpp located in Os/Stub/test/File.cpp in TestFile::open()
           * here we set values in StaticData::data 
              <img width="1591" height="1211" alt="image" src="https://github.com/user-attachments/assets/758610f1-f57a-4e29-9a7c-74f8b5dcddda" />
-          * Note that Static::data.pointer = 0
+          * Note that StaticData::data.pointer = 0
+      * this->m_crc = FILE::INITIAL_CRC  // where this is the File class defined in Os/File.hpp
+      * now we are in File::open() 
+    * now we do the CRC place holder paramFile.write() on line 158 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
+      *  stat = paramFile.write(reinterpret_cast<const U8*>(&crc), writeSize, Os::File::WaitType::WAIT);
+paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(const U8* buffer, FwSizeType& size, File::WaitType wait)  in File.cpp in Os/File.cpp    
+         * File::write() calls this->m_delegate.write(buffer, size, wait) where this is the File class defined in Os/File.hpp
+           * here is the address of this 
+
+
 
 
 
