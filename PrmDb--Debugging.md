@@ -101,14 +101,22 @@ CINDY README!!! I think the issue is that I have to call the different parts of 
 
 
 # What does paramFile look like? 
-* crc placeholder = 0xFFFF FFFF size = 4 bytes
-* For each used database entry (see line 175 of PrmDbImpl.cpp
-  * PRMDB_ENTRY_DELIMITER=0xa5  size=1 bytes
-  * recordSize (param ID plus  data) size=4
-  * param ID (size=4)
-  * param val (size=4)
+* total file size is 30 bytes
+  * 4 (file CRC) + first DB entry (13 bytes) + second DB entry (13 bytes)
+* crc placeholder = 0xFFFF FFFF size = 4 bytes  (for the entire file)
+  * final CRC, which replaces the crc placeholder above
+* For each used database entry (see line 175 of PrmDbImpl.cpp  
+  * First entry (13 bytes)
+    * PRMDB_ENTRY_DELIMITER=0xa5  size=1 bytes
+    * recordSize (param ID plus  data) size=4
+    * param ID (size=4)
+    * param val (size=4)
+  * Second entry (13 bytes)
+    * PRMDB_ENTRY_DELIMITER=0xa5  size=1 bytes
+    * recordSize (param ID plus  data) size=4
+    * param ID (size=4)
+    * param val (size=4)
 NOTE: numRecords = 2
-* final CRC, which replaces the crc placeholder above
 
 
 [prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt](https://github.com/user-attachments/files/24065667/prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt)
