@@ -108,14 +108,14 @@ CINDY README!!! I think the issue is that I have to call the different parts of 
 * For each used database entry (see line 175 of PrmDbImpl.cpp  
   * First entry (13 bytes)
     * PRMDB_ENTRY_DELIMITER=0xa5  size=1 bytes
-    * recordSize (param ID plus  data) size=4
-    * param ID (size=4)
-    * param val (size=4)
+    * recordSize (param ID plus  data) size=4     
+    * param ID (size=4)                          (param ID 33 = 0x21)
+    * param val (size=4)                         (param val 0x15)
   * Second entry (13 bytes)
     * PRMDB_ENTRY_DELIMITER=0xa5  size=1 bytes
     * recordSize (param ID plus  data) size=4
-    * param ID (size=4)
-    * param val (size=4)
+    * param ID (size=4)                          (param ID 37 = 0x25)
+    * param val (size=4)                         (param val 0x30)
 NOTE: numRecords = 2
 
 
