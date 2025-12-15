@@ -143,6 +143,13 @@ NOTE: numRecords = 2
 CRC buffer for 26 bytes
 <img width="1461" height="872" alt="image" src="https://github.com/user-attachments/assets/45f7b3fe-a64e-4fb6-8084-56d7e3adf7fd" />
 
+# File write
+* starts at PRM_SAVE_FILE_cmdHandler() in PrmDbImpl.cc which calls paramFile.write() from Os::File::write() in Os/File.cpp
+  * Os::File::write() calls PrmDbTester::PrmDbTestFile::write() from PrmDbTester.cpp
+    * which then calls Os::Stub::File::Test::TestFile::write()
+<img width="1183" height="218" alt="image" src="https://github.com/user-attachments/assets/7f288789-00d2-44f5-a5b2-a8e60db31c40" />
+
+
 
 # Question for Michael Starch
 * * ask what I should put  for the https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f Topology
