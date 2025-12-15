@@ -121,6 +121,12 @@ NOTE: numRecords = 2
 
 [prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt](https://github.com/user-attachments/files/24065667/prmDb-PRM_SAVE_FILE_cmdHandler-unitTest.txt)
 
+# PrmDbTester::runFileReadError()
+* This is what the this->m_io_data looks like on the first iteration of the while loop
+<img width="788" height="489" alt="image" src="https://github.com/user-attachments/assets/80948b15-3bef-45a1-9734-b74d5e801152" />
+<img width="788" height="489" alt="image" src="https://github.com/user-attachments/assets/75e9fa2c-ff15-4dac-b473-38ac422bcedc" />
+
+
 # Walk through readParamFileImpl() in PrmDbImpl.cpp
 * line 398 read the fileCrc  from the paramFile, which is 0xffff  ffff
 * line 411 readSize = 128
