@@ -146,8 +146,18 @@ CRC buffer for 26 bytes
 # File write
 * starts at PRM_SAVE_FILE_cmdHandler() in PrmDbImpl.cc which calls paramFile.write() from Os::File::write() in Os/File.cpp
   * Os::File::write() calls PrmDbTester::PrmDbTestFile::write() from PrmDbTester.cpp
-    * which then calls Os::Stub::File::Test::TestFile::write()
+    * which then calls Os::Stub::File::Test::TestFile::write() located in Os/Stub/test/File.cpp
+      * Then it writes to StaticData::data, and writes the data to StaticData::data.writeResult then updates  data.pointer
 <img width="1183" height="218" alt="image" src="https://github.com/user-attachments/assets/7f288789-00d2-44f5-a5b2-a8e60db31c40" />
+
+# File read
+* Starts at Svc::PrmDbTester::runFileReadError()
+* Svc::PrmDbImpl::readParamFile()
+* Svc::PrmDbImpl::readParamFileImpl()
+* Os::File::read()
+* Os::File::read()
+* Svc::PrmDbTester::PrmDbTestFile::read()
+<img width="1080" height="218" alt="image" src="https://github.com/user-attachments/assets/27407677-1fc7-4a4f-a867-44277d88fea5" />
 
 
 
