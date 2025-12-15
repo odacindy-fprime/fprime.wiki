@@ -139,6 +139,10 @@ NOTE: numRecords = 2
 
 [prmDb-PRM_SAVE_FILE_cmdHandler-unitTest-try2.txt](https://github.com/user-attachments/files/24066213/prmDb-PRM_SAVE_FILE_cmdHandler-unitTest-try2.txt)
 
+* Trying to understand why the second this->m_impl.readParamFile()  in PrmDbTester.cpp::runuffFileReadError() has issues when it reads the  
+CRC buffer for 26 bytes
+<img width="1461" height="872" alt="image" src="https://github.com/user-attachments/assets/45f7b3fe-a64e-4fb6-8084-56d7e3adf7fd" />
+
 
 # Question for Michael Starch
 * * ask what I should put  for the https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f Topology
