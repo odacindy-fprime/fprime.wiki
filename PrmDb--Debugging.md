@@ -153,8 +153,8 @@ CRC buffer for 26 bytes
 <img width="1461" height="872" alt="image" src="https://github.com/user-attachments/assets/45f7b3fe-a64e-4fb6-8084-56d7e3adf7fd" />
 
 
-> [! IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)]
->
+> [!NOTE]
+> IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
 
 
 # File write
