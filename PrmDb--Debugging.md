@@ -54,7 +54,7 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
              * if I use the debugger and type buffer, i can see that it contains the 0xffff ffff and that the writeSize is 4.
              * and I can see that it writes the data into StaticData::data.writeResult + StaticData::data.pointer.  so in the debugger I can look at StaticData::data.writeResult and see that the placeholder CRC 0xffff ffff was written
 
-              <img width="1394" height="1187" alt="image" src="https://github.com/user-attachments/assets/f2437025-3598-4cc8-873f-0c7065022232" />
+<img width="1394" height="1187" alt="image" src="https://github.com/user-attachments/assets/f2437025-3598-4cc8-873f-0c7065022232" />
 
              * this is what it looks like after the write of the placeholder CRC 
                <img width="799" height="731" alt="image" src="https://github.com/user-attachments/assets/958174a0-8aed-4973-9556-6edc4b96b560" />
