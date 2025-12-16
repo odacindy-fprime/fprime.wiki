@@ -178,11 +178,16 @@ CRC buffer for 26 bytes (on hindsight, if I remember correctly, i think it was r
 * Svc::PrmDbTester::PrmDbTestFile::->Os::Stub::File::Test::TestFile::read()
 <img width="1080" height="218" alt="image" src="https://github.com/user-attachments/assets/27407677-1fc7-4a4f-a867-44277d88fea5" />
 
-
+# Status
+* Implemented adding the CRC to PrmDb param files.
+* Updated existing Unit tests and added a couple more test cases https://github.com/odacindy-fprime/fprime/commit/c8e3ce3da26b4eb6ad3dafaf115b9f6900f3f237
 
 # Question for Michael Starch
 * ask what I should put  for the https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f Topology
-* here are the changes for the seek() 
+* here are the changes for the seek() https://github.com/nasa/fprime/compare/devel...odacindy-fprime:fprime:issue-4270-addCrcChkToPrmDb-withPrintfsAndCINDYposition
+* Do I have to check something like crc_buffer, where I would need to know the size of the file, to figure out if the crc_buffer size returned is correct. So would require hooking that up into the existing system.
+* What are the guidelines for updating these changes in the higher level modules, e.g., Os/File.pp, Os/Stubs/test/File.cpp
+  * notice that the peek unit test was not thorough, 
 
 Reference for questions:
 * location of PrmDb CRC commits from leonardo
