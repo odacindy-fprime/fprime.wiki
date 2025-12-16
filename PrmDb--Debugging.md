@@ -85,7 +85,6 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
 * runNominalSaveFile is called by TEST NominalFileSaveTest completed successfully and the CRC matched 
     >>> hex(869768403)
     '0x33d79cd3'
-* ask what I should put  for the https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f Topology
 
 # PrmDbTester::runNominalLoadFile
 * calls runNominalSaveFile()
@@ -175,4 +174,16 @@ CRC buffer for 26 bytes
 
 
 # Question for Michael Starch
-* * ask what I should put  for the https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f Topology
+* ask what I should put  for the https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f Topology
+* here are the changes for the seek() 
+
+Reference for questions:
+* location of PrmDb CRC commits from leonardo
+   * See https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commits/devel/Svc/PrmDb
+   * first commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/61e4772c73052368525edddb431025da7f7bcf5c
+   * second commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/631f4b906ce6da43ca4ddc46809932fb41f6c12b
+   * third commit: https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/fab7372f8f6572f82e60c856ace50279f736ac7f
+   * merge into development https://github.jpl.nasa.gov/Leonardo/leonardo-fsw/commit/e048da5d10abd984230f695a9ddcd0789b547192
+* Cindy's commits for reference  (not official commits since these have a lot of  debugging, etc.)
+  * branch name ([issue-4270-addCrcChkToPrmDb](https://github.com/odacindy-fprime/fprime/compare/issue-4270-addCrcChkToPrmDb)) https://github.com/odacindy-fprime/fprime/commit/95247fb85811b58f3bfac1644070ab6b77a2c503
+  * branch name ([issue-4270-addCrcChkToPrmDb-withPrintfsAndCINDYposition](https://github.com/odacindy-fprime/fprime/compare/issue-4270-addCrcChkToPrmDb-withPrintfsAndCINDYposition))  https://github.com/odacindy-fprime/fprime/commit/c8e3ce3da26b4eb6ad3dafaf115b9f6900f3f237
