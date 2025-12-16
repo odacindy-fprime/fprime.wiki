@@ -57,7 +57,9 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
 <img width="1394" height="1187" alt="image" src="https://github.com/user-attachments/assets/f2437025-3598-4cc8-873f-0c7065022232" />
 
              * this is what it looks like after the write of the placeholder CRC 
-               <img width="799" height="731" alt="image" src="https://github.com/user-attachments/assets/958174a0-8aed-4973-9556-6edc4b96b560" />
+
+<img width="799" height="731" alt="image" src="https://github.com/user-attachments/assets/958174a0-8aed-4973-9556-6edc4b96b560" />
+
     * Next we jump the the paramFile.write() for the file CRC on line 298 of PrmDbImpl.cpp in PRM_SAVE_FILE_cmdHandler()
       * confirmed writeSize is 4 and crc is 869768403 = '0x33d79cd3'
       * calls File::write() in File.cpp in Os/File.cpp
