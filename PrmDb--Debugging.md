@@ -7,11 +7,11 @@
 * Note that the PRMDB_ENTRY_DELIMETER is 0xA5.
 * NOTE: things seem to be written to StaticData::data which is in Os/Stub/test/File.cpp
     <img width="1719" height="660" alt="image" src="https://github.com/user-attachments/assets/52fb4822-7343-450c-8486-663e5927f328" />
-* The failure occurs for PDB-001 because of the following. In particular the EVR on line 579 of PrmDbImpl.cpp is not being produced.  This EVR is in  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
+* The failure occurs for PDB-001 because of the following. In particular the EVR on line 579 of PrmDbImpl.cpp is not being produced probably  because there was a warning EVR  earlier followed by a return, so must  figure out where it returned and why.  I think this was because  the  CRC was being written at the end of the paramFile instead  of the beginning, because  the seek() was  not properly workinng.
     <img width="789" height="29" alt="image" src="https://github.com/user-attachments/assets/bf8d1a3b-8b39-4c8d-8328-e159217e6591" />
     <img width="792" height="317" alt="image" src="https://github.com/user-attachments/assets/e3ec6d03-8582-4259-ad2c-8168254ffa8d" />
     <img width="1063" height="631" alt="image" src="https://github.com/user-attachments/assets/4c38e509-f19f-4a63-9037-41b97c4099a5" />
-* NOTE: the NomainlfileSaveTest in PrmDbTestMain.cpp completes successfully, so we next go to runNominalSaveFile, which is PDB-004
+* NOTE: the NominalFileSaveTest in PrmDbTestMain.cpp completes successfully, so we next go to runNominalSaveFile, which is PDB-004
 * NOTE: here  is where we can see the TestFile.prm data
     <img width="928" height="1139" alt="image" src="https://github.com/user-attachments/assets/e61e936e-507c-4073-ba5e-083987793b67" />
 * We are currently in PrmDbTester::PrmDbTestFile::write() where you can see that s_tester->m_io_data has the contents of the file and has the placeholder CRC, which will be soon be changed  to 0x3
@@ -68,6 +68,8 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
 
 
 CINDY README!!! I think the issue is that I have to call the different parts of the save test in the TestMain!!!, so we have the same tester! i think?
+
+* IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
 
 
 # PrmDbTester::runNominalSaveFile
