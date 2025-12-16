@@ -90,7 +90,7 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
 * calls runNominalSaveFile()
 * PDB-001 The Svc::PrmDb component shall load parameter values from a file 
 * call the following in PrmDbTester::runNominalLoadFile()
-  * this->m_impl.readParamFile();  NOTE: this readParamFile() method is implmeneted in PrmDbImpl.cpp, line 58
+  * this->m_impl.readParamFile();  NOTE: this readParamFile() method is implemented in PrmDbImpl.cpp, line 58
   * readParamFile() calls readParamFileImpl() on line 410
 * readParamFileImpl()
    * fileName = "TestFile.prm"
@@ -153,6 +153,10 @@ CRC buffer for 26 bytes
 <img width="1461" height="872" alt="image" src="https://github.com/user-attachments/assets/45f7b3fe-a64e-4fb6-8084-56d7e3adf7fd" />
 
 * IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
+
+> [!NOTE]
+> IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
+
 
 # File write
 * starts at PRM_SAVE_FILE_cmdHandler() in PrmDbImpl.cc which calls paramFile.write() from Os::File::write() in Os/File.cpp
