@@ -23,7 +23,6 @@
 * and the following is the paramFile.write for the calculated file CRC on line 298 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
 <img width="958" height="290" alt="image" src="https://github.com/user-attachments/assets/a8c74113-9753-4270-b02a-b2abea22bc3f" />
 
-
 * Start in PrmDbTester::runNominalSaveFile()
   * print out REQUIREMENT("PDB-004")
   * this->sendCmd_PRM_SAVE_FILE(0,12)
@@ -58,22 +57,21 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
              * this is what it looks like after the write of the placeholder CRC 
                <img width="799" height="731" alt="image" src="https://github.com/user-attachments/assets/958174a0-8aed-4973-9556-6edc4b96b560" />
     * Next we jump the the paramFile.write() for the file CRC on line 298 of PrmDbImpl.cpp in PRM_SAVE_FILE_cmdHandler()
-      * confirmed writeSize is 4 and crc is 869768403 = ''0x33d79cd3'
+      * confirmed writeSize is 4 and crc is 869768403 = '0x33d79cd3'
       * calls File::write() in File.cpp in Os/File.cpp
         * which calls this->m_delgate.write(buffer, size, wait)  where the address of this is 0x00007ff7bfef2c20, address of s_tester is same as above
         * s_tester->m_io_data has the contents of the file 
 <img width="899" height="991" alt="image" src="https://github.com/user-attachments/assets/78e4f374-3840-4c56-8895-6d66a62e5f0c" />
-          * which now calls this->Os::Stb::File::Test::TestFile::write(buffere, size, wait)
+          * which now calls this->Os::Stub::File::Test::TestFile::write(buffer, size, wait)
+
             * now we are in Os/Stub/test/File.cpp  TestFile::write(), where we are writing to StaticData::data
             * so here are the contents of StaticData::data after the memcpy but before the update of the StaticData::data.pointer 
               <img width="906" height="1091" alt="image" src="https://github.com/user-attachments/assets/32ca524e-9743-4395-981b-29ba15dfa412" />
-            *  NOTE: that the  data.pointer  should be 0 and NOT 30, otherwise, we are not writing the new CRC  to the correct location 
+            *  NOTE: that the  data.pointer  should be 0 and NOT 30, otherwise, we are not writing the new CRC  to the correct location (this was why we were getting crc != fileCrc since the placeholder crc was 0xffff ffff and not the expected 0x33d79cd3
                <img width="906" height="964" alt="image" src="https://github.com/user-attachments/assets/b7a1b736-721a-4562-b339-11e3136bcabe" />
 
 
-CINDY README!!! I think the issue is that I have to call the different parts of the save test in the TestMain!!!, so we have the same tester! i think?
 
-* IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
 
 
 # PrmDbTester::runNominalSaveFile
@@ -148,6 +146,8 @@ NOTE: numRecords = 2
 * Trying to understand why the second this->m_impl.readParamFile()  in PrmDbTester.cpp::runuffFileReadError() has issues when it reads the  
 CRC buffer for 26 bytes
 <img width="1461" height="872" alt="image" src="https://github.com/user-attachments/assets/45f7b3fe-a64e-4fb6-8084-56d7e3adf7fd" />
+
+* IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
 
 # File write
 * starts at PRM_SAVE_FILE_cmdHandler() in PrmDbImpl.cc which calls paramFile.write() from Os::File::write() in Os/File.cpp
