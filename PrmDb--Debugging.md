@@ -70,9 +70,11 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
 
             * now we are in Os/Stub/test/File.cpp  TestFile::write(), where we are writing to StaticData::data
             * so here are the contents of StaticData::data after the memcpy but before the update of the StaticData::data.pointer 
-              <img width="906" height="1091" alt="image" src="https://github.com/user-attachments/assets/32ca524e-9743-4395-981b-29ba15dfa412" />
+
+<img width="906" height="1091" alt="image" src="https://github.com/user-attachments/assets/32ca524e-9743-4395-981b-29ba15dfa412" />
             *  NOTE: that the  data.pointer  should be 0 and NOT 30, otherwise, we are not writing the new CRC  to the correct location (this was why we were getting crc != fileCrc since the placeholder crc was 0xffff ffff and not the expected 0x33d79cd3
-               <img width="906" height="964" alt="image" src="https://github.com/user-attachments/assets/b7a1b736-721a-4562-b339-11e3136bcabe" />
+              
+<img width="906" height="964" alt="image" src="https://github.com/user-attachments/assets/b7a1b736-721a-4562-b339-11e3136bcabe" />
 
 
 
