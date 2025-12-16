@@ -144,17 +144,21 @@ NOTE: numRecords = 2
 * so when we return back to line 421 in PrmDbImpl.cpp, the paramFile.read() returns this->m_crcBuffer with the value of the delimiter = 0xa5
 * on line 428 of PrmDbImpl.cpp, we call computeCrc and pass it readSize = 30, and the computed crc is 0.
     <img width="1790" height="1141" alt="image" src="https://github.com/user-attachments/assets/3dca72e6-0e2f-4c80-ab18-e3dc8f2e16fe" />
-* note that the first time we call paramFile.read on line 421, it returns 30, the second time it returns 0, so we can jump out of the while loop on line 417 of PrmDbImpl.cpp
+* note that the first time we call paramFile.read on line 421, it returns 30, the second time it returns 0, so we can jump out of the while loop on line 417 of PrmDbImpl.cpp. the reason this while loop exists is because the crc_buffer contains the param DB entries and can have several entries.  the entire paramFile consiste of the fileCrc + crc_buffer.
 
 [prmDb-PRM_SAVE_FILE_cmdHandler-unitTest-try2.txt](https://github.com/user-attachments/files/24066213/prmDb-PRM_SAVE_FILE_cmdHandler-unitTest-try2.txt)
 
 * Trying to understand why the second this->m_impl.readParamFile()  in PrmDbTester.cpp::runuffFileReadError() has issues when it reads the  
-CRC buffer for 26 bytes
+CRC buffer for 26 bytes (on hindsight, if I remember correctly, i think it was related to the note below, indicating that the unit test takes advantage of the s_tester->m_waits in the read() and write() methods in PrmDbTester::PrmDbTestFile to determine when to inject errors or not.  Typically it injects errors when s_tester->m_waits == 0, so therefore, sometimes we have to artificially increase m_waits to a larger number, so the error trips when we want it to trip in order to invoke the warning EVR that we are trying to trigger.
 <img width="1461" height="872" alt="image" src="https://github.com/user-attachments/assets/45f7b3fe-a64e-4fb6-8084-56d7e3adf7fd" />
 
 
 > [!NOTE]
-> IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572)
+> IMPORTANT!! In  readParamFileImpl (this is probably because when we do a paramFile.write(), there is a location in PrmDbTester.cpp (see line 1378 of PrmDbTester::PrmDbTestFile::write() where it checks s_tester->m_waits, which will inject an error  if m_waits == 0. There  is a similar error injection for  PrmDbTester::PrmDbTestFile::read() on line 1352.   So, it is important to set m_waits to the desired value in PrmDbTester.cpp (see examples on line 363, 421, 460, 523, 572). In some of these examples, we artificially increased the m_waits so we triggered the error at the correct paramFile.read() and/or paramFile.write() status error checks in the PrmDbImpl::readParamFileImpl() and the PrmDbImpl::PRM_SAVE_FILE_cmdHandler() methods when we check to see if the correct WARNING EVR,  this->log_WARNING_LO_PrmDbFileLoad()   or this->log_WARNING_HI_PrmFileWriteError() occurred
+    * Examples:
+       * this->log_WARNING_HI_PrmFileWriteError(PrmWriteError::DELIMITER, static_cast<I32>(numRecords), stat);
+       * this->log_WARNING_HI_PrmFileReadError(PrmReadError::PARAMETER_VALUE, static_cast<I32>(recordNumTotal),
+
 
 
 # File write
