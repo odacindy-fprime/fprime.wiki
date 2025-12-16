@@ -14,18 +14,20 @@
 * NOTE: the NominalFileSaveTest in PrmDbTestMain.cpp completes successfully, so we next go to runNominalSaveFile, which is PDB-004
 * NOTE: here  is where we can see the TestFile.prm data
     <img width="928" height="1139" alt="image" src="https://github.com/user-attachments/assets/e61e936e-507c-4073-ba5e-083987793b67" />
-* We are currently in PrmDbTester::PrmDbTestFile::write() where you can see that s_tester->m_io_data has the contents of the file and has the placeholder CRC, which will be soon be changed  to 0x3
+* We are currently in PrmDbTester::PrmDbTestFile::write() where you can see that s_tester->m_io_data has the contents of the file and has the placeholder CRC, which will be soon be changed  to crc 869768403 = '0x33d79cd3'
 <img width="781" height="634" alt="image" src="https://github.com/user-attachments/assets/6e76e46a-b33c-4b64-88de-ad460d7126c0" />
+
 * the following is the paramFile.write for the placeholder crc 0xffff ffff on line 158 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
     <img width="797" height="102" alt="image" src="https://github.com/user-attachments/assets/87eca0dd-7ae0-4a24-ace3-26cd1055474c" />
-* and the followign is the paramFile.write for the calculated file CRC on line 298 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
+
+* and the following is the paramFile.write for the calculated file CRC on line 298 of PrmDbImpl::PRM_SAVE_FILE_cmdHandler()
 <img width="958" height="290" alt="image" src="https://github.com/user-attachments/assets/a8c74113-9753-4270-b02a-b2abea22bc3f" />
 
 
 * Start in PrmDbTester::runNominalSaveFile()
   * print out REQUIREMENT("PDB-004")
   * this->sendCmd_PRM_SAVE_FILE(0,12)
-  * invoke() eventually switches on the opcode and calls compPtr->PRM_SAVE+FILE_cmdHandlerBase()  in build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb where opcodes are found in in build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbComponentAc.hpp
+  * invoke() eventually switches on the opcode and calls compPtr->PRM_SAVE_FILE_cmdHandlerBase()  in build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb where opcodes are found in in build-fprime-automatic-native-ut/F-Prime/Svc/PrmDb/PrmDbComponentAc.hpp
     <img width="1152" height="122" alt="image" src="https://github.com/user-attachments/assets/c0166afe-8c89-46fb-9b8f-626fc5f1e80b" />
   * then it calls "this->m_impl.doDispatch()" in "PrmDbTester::runNominalSaveFile()"
     * then it eventually calls "this->PRM_SAVE_FILE_cmdHandler(_opCode,m _cmdSeq)" in PrmDbComponentAc.cpp
@@ -47,6 +49,8 @@ paramFile.write() in PRM_SAVE_FILE_cmdHandler() is   File::Status File::write(co
            * here is the address of "this" 0x00007ff7bfef2c20
              <img width="1224" height="501" alt="image" src="https://github.com/user-attachments/assets/533e1313-a98c-4e89-8ceb-58ea76d1f3bf" />
            * NOTE: there is an s_tester in PrmDbTester.cpp, which is set when we call setTester(), which is called when we instantiate PrmDbTester  address of s_tester 0x00007ff7bfefcbe0
+<img width="713" height="437" alt="image" src="https://github.com/user-attachments/assets/20efb9f7-4892-4ec0-9249-96176b88d951" />
+
            * Now we are in TestFile::write() in File.cpp where we store things into StaticData::data
              * if I use the debugger and type buffer, i can see that it contains the 0xffff ffff and that the writeSize is 4.
              * and I can see that it writes the data into StaticData::data.writeResult + StaticData::data.pointer.  so in the debugger I can look at StaticData::data.writeResult and see that the placeholder CRC 0xffff ffff was written
