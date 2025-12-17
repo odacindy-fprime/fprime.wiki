@@ -126,7 +126,7 @@
   * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types, click on the pencil next to the build type in the line (e.g., "F' Unit Test preset") underneath "Configure" and you will see the choices. 
 * If you click the symbol (looks like a box with dots in it with an arrow pointing down) next to "Build", the it will do a "build all" 
      <img width="399" height="77" alt="image" src="https://github.com/user-attachments/assets/eaaec719-8b73-48b8-b38e-641f100df956" />
-* If you want to build unit test, then go to the "[Targets in Preset]" under "Build" and click edit (looks like a pencil) on it, it will allow you to select a target. Type your target, in our current assignment we are working on CRC for PrmDB, so we search for Svc_PrmDb in the entry box and select Svc_PrmDb_ut_exe
+* If you want to build unit test, then go to the "[Targets in Preset]" under "Build" and click edit (looks like a pencil) on it, it will allow you to select a target. Type your target, in our current assignment we are working on CRC for PrmDB, so we search for Svc_PrmDb in the entry box and select Svc_PrmDb_ut_exe (if you are trying to test Os, select Os_ut_exe)
      <img width="265" height="60" alt="image" src="https://github.com/user-attachments/assets/f4beb5ff-79af-4577-961b-66e7aae1ca9c" />
      <img width="616" height="396" alt="image" src="https://github.com/user-attachments/assets/7a8f1282-472f-4d46-9bcc-fc0a9bcaef16" />
      <img width="408" height="72" alt="image" src="https://github.com/user-attachments/assets/6958d89a-d17a-43f3-8013-df5828582471" />
@@ -186,4 +186,5 @@
     [ERROR] /Users/coda/fprime-crc-prmDb-LOCAL-dev2/crc-prmDb/fprime/build-fprime-automatic-native-ut already exists.
 
   * fprime-util build --ut
-  * fprime-util check
+  * fprime-util checkOs_
+* Important, if we do unit test using vscode, when we search for the "Targets in Preset", we can search for Os_ut_exe
