@@ -181,5 +181,6 @@
 * Example:
   * cd fprime/Os/Stub
   * fprime-util gennerate --ut (NOTE: It said it already exists.)
+
     (fprime-venv) MT-207201:Stub coda$ fprime-util generate --ut
-[ERROR] /Users/coda/fprime-crc-prmDb-LOCAL-dev2/crc-prmDb/fprime/build-fprime-automatic-native-ut already exists.
+    [ERROR] /Users/coda/fprime-crc-prmDb-LOCAL-dev2/crc-prmDb/fprime/build-fprime-automatic-native-ut already exists.
