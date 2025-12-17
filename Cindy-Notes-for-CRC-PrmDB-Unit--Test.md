@@ -184,3 +184,6 @@
 
     (fprime-venv) MT-207201:Stub coda$ fprime-util generate --ut
     [ERROR] /Users/coda/fprime-crc-prmDb-LOCAL-dev2/crc-prmDb/fprime/build-fprime-automatic-native-ut already exists.
+
+  * fprime-util build --ut
+  * fprime-util check
