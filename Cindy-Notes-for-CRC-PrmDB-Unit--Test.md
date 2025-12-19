@@ -188,3 +188,16 @@
   * fprime-util build --ut
   * fprime-util checkOs_
 * Important, if we do unit test using vscode, when we search for the "Targets in Preset", we can search for Os_ut_exe
+
+
+#-----------------------------------------------------------------------
+# Run all Unit tests and integration tests across several systems.
+[Contributing Guidelines](https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md)
+* fprime-util purge
+* fprime-util generate --ut  (NOTE: that I did not use the clang-tidy option since it was problematic)
+* fprime-util build --all --ut
+* fprime-util check --all
+<img width="788" height="1301" alt="image" src="https://github.com/user-attachments/assets/e215561f-03c2-4044-964b-946476d472b4" />
+
+
+
