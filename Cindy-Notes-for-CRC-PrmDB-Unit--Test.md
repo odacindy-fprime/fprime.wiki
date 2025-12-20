@@ -197,6 +197,15 @@
 * fprime-util generate --ut  (NOTE: that I did not use the clang-tidy option since it was problematic)
 * fprime-util build --all --ut
 * fprime-util check --all
+
+# Run formatter
+cd Svc/PrmDb
+fprime-util format -d .
+git add -u .
+git commit -m "lsdkfjdlj message"
+git push
+
+# then do a pull request
 <img width="788" height="1301" alt="image" src="https://github.com/user-attachments/assets/e215561f-03c2-4044-964b-946476d472b4" />
 
 
