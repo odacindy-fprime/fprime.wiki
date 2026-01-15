@@ -1,3 +1,5 @@
+possibly useful link? https://github.com/nasa/fprime/discussions/2807
+
 # Walking through NominalSaveTest
 * Current location in Prm_SAVE_FILE_cmdHandler() in File::write() from the top level call PrmDbTestFile::write()  in PrmDbTester.cpp in order to write the placeholder for the CRC (0xFFFF FFFF) on line 157 of PrmDbImpl.cpp in PrmDbImpl::PRM _SAVE_FILE_cmdHandler().
      <img width="1189" height="1112" alt="image" src="https://github.com/user-attachments/assets/182edf2e-f19b-4bf4-a919-17a7eb552ff2" />
