@@ -27,7 +27,7 @@ F´ infrastructure coordination (Team Sprint Tag-Up)	Wednesday 2:00pm-3:00pm, 30
 |  x  | submitting to F'                        |                   | https://github.jpl.nasa.gov/FPRIME/fprime-sw/wiki/Submitting-to-F%C2%B4#checking-out-the-code-for-future-contributions |
 |     | Projects and Deployments what are they? |                   | https://fprime.jpl.nasa.gov/devel/docs/user-manual/overview/proj-dep/ |
 |  x  | Simple onboarding guide                 |                   |  https://github.jpl.nasa.gov/FPRIME/fprime-open-source-re view/wiki/So-You-Want-To-Work-on-F%C2%B4:-A-Simple-On%E2%80%90Boarding-Guide|
-|     | F'  FIT CI Setup Gu9ide                 |                   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/F'-Platform-CI---Reusable-FIT-CI-Setup-Guide|
+|     | F' Platform CI Reusable FIT CI Setup Guide                 |   This guide goes through how to setup a new Continuous Integration (CI) workflow on a new F’ Prime platform(s). This guide uses the reusable FIT CI workflow that will quickly get your new platform running in CI.                | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/F'-Platform-CI---Reusable-FIT-CI-Setup-Guide|
 |  x  | Adding new features to F'               |                   |  https://github.com/nasa/fpp/wiki/Adding-New-Features-to-FPP#integration-with-f-prime |
 |  x  |  Contributing Guidelines (open source CONTRIBUTING.md)| Important!!!|https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md |
 |     | Onboarding Collective Notes             |                   | https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/On%E2%80%90Boarding-Collective-Notes| 
