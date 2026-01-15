@@ -1,6 +1,8 @@
 # References
   * https://github.com/nasa/fprime/blob/devel/CONTRIBUTING.md
   * https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/So-You-Want-To-Work-on-F%C2%B4:-A-Simple-On%E2%80%90Boarding-Guide
+  * https://github.jpl.nasa.gov/FPRIME/fprime-open-source-review/wiki/F'-Platform-CI---Reusable-FIT-CI-Setup-Guide#overview
+  * https://github.com/nasa/fpp/wiki/Adding-New-Features-to-FPP#f-prime-integration
 
 # Example pull-request
 https://github.com/nasa/fprime/pull/4586
