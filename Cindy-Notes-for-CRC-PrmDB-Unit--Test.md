@@ -140,6 +140,11 @@
      <img width="616" height="396" alt="image" src="https://github.com/user-attachments/assets/7a8f1282-472f-4d46-9bcc-fc0a9bcaef16" />
      <img width="408" height="72" alt="image" src="https://github.com/user-attachments/assets/6958d89a-d17a-43f3-8013-df5828582471" />
 * If you click the symbol (looks like a box with dots in it with an arrow pointing down) next to "Build", the it will do a "build all" 
+  * If it complains, it could be because it can't cmake, so you can add it to your /Users/coda/Library/Application Support/Code/user
+/settings.json file and put the following line:
+
+        "cmake.cmakePath": "/Users/coda/FPRIME-INFRA/fprime/fprime-venv/bin/cmake"
+
      <img width="399" height="77" alt="image" src="https://github.com/user-attachments/assets/eaaec719-8b73-48b8-b38e-641f100df956" />
 * Next either click 'Build" in one of the two places:
   * the orange bar on the bottom 
