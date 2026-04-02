@@ -123,13 +123,18 @@
     "cmake.debugConfig": {
         "MIMode": "lldb"
     },
-* next on the panel to the right of the leftmost panel, Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: (1) release (standard flight build) (to run fsw without debug) (2) debug (flight build with debug symbols on) to run FSW with debug, and (3) debug UT (builds unit tests along with building the other things.) to run unit tests with debug
+* next on the panel to the right of the leftmost panel, 
+  * Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: 
+    * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types, click on the pencil next to the build type in the line (e.g., "F' Unit Test preset") underneath "Configure" and you will see the choices. 
+    * The build types are the following:
+      1. release (standard flight build) (to run fsw without debug) 
+      1. debug (flight build with debug symbols on) to run FSW with debug, and 
+      1. debug UT (builds unit tests along with building the other things.) to run unit tests with debug
+
      <img width="457" height="194" alt="image" src="https://github.com/user-attachments/assets/b5351ae9-5eee-4a1b-b882-b90f15b01ffb" />
      <img width="606" height="139" alt="image" src="https://github.com/user-attachments/assets/3168f1e8-310f-4b2e-b50c-bd3ee0ca2bd7" />
      <img width="405" height="670" alt="image" src="https://github.com/user-attachments/assets/0a19e260-9b07-4c8a-8bd8-12f8a2966d63" />
-
-
-  * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types, click on the pencil next to the build type in the line (e.g., "F' Unit Test preset") underneath "Configure" and you will see the choices. 
+  
 * If you click the symbol (looks like a box with dots in it with an arrow pointing down) next to "Build", the it will do a "build all" 
      <img width="399" height="77" alt="image" src="https://github.com/user-attachments/assets/eaaec719-8b73-48b8-b38e-641f100df956" />
 * If you want to build unit test, then go to the "[Targets in Preset]" under "Build" and click edit (looks like a pencil) on it, it will allow you to select a target. Type your target, in our current assignment we are working on CRC for PrmDB, so we search for Svc_PrmDb in the entry box and select Svc_PrmDb_ut_exe (if you are trying to test Os, select Os_ut_exe)
