@@ -5,6 +5,7 @@ possibly useful link? https://github.com/nasa/fprime/discussions/2807
 * Make sure CMake is installed on your system
 * macOS: You do not need the full Xcode IDE (which is several gigabytes). You only need the Xcode Command Line Tools, which provide the clang compiler and lldb debugger. You can install these by running xcode-select --install in your terminal.
 * C/C++ Extension: The Microsoft C/C++ extension is required for IntelliSense and the actual debugging engine.
+* NOTE: I did not need a launch.json file to do the debugging
 
 
 <img width="573" height="72" alt="image" src="https://github.com/user-attachments/assets/4666206f-3031-43e6-856a-5bcc28e9b19e" />
