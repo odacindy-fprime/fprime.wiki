@@ -118,6 +118,10 @@
 * cd /Users/coda/FPRIME-INFRA/fprime/Svc/PrmDb
 * Click on the triangle with a tool in it on the leftmost panel (11th icon down)
      <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
+* Note, I also added the following to /Users/coda/Library/Application Support/Code/user
+    "cmake.debugConfig": {
+        "MIMode": "lldb"
+    },
 * next on the panel to the right of the leftmost panel, Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: (1) release (standard flight build) (to run fsw without debug) (2) debug (flight build with debug symbols on) to run FSW with debug, and (3) debug UT (builds unit tests along with building the other things.) to run unit tests with debug
      <img width="457" height="194" alt="image" src="https://github.com/user-attachments/assets/b5351ae9-5eee-4a1b-b882-b90f15b01ffb" />
      <img width="606" height="139" alt="image" src="https://github.com/user-attachments/assets/3168f1e8-310f-4b2e-b50c-bd3ee0ca2bd7" />
