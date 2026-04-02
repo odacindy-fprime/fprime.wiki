@@ -119,6 +119,7 @@
 * Click on the triangle with a tool in it on the leftmost panel (11th icon down)
      <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
 * Note, I also added the following to /Users/coda/Library/Application Support/Code/user
+
     "cmake.debugConfig": {
         "MIMode": "lldb"
     },
