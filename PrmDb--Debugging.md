@@ -4,6 +4,8 @@ possibly useful link? https://github.com/nasa/fprime/discussions/2807
 
 <img width="573" height="72" alt="image" src="https://github.com/user-attachments/assets/4666206f-3031-43e6-856a-5bcc28e9b19e" />
 
+* IMPORTANT!! When you want to debug, you  need to click on the ladybug on the bottom bar. NOT the 4th icon on the left panel with the ladybug on a triangle, since that will ask you for a launch.json and ask you to click the run and debug button and complain about stuff.  So avoid that left panel debug and use the ladybug on the bottom!!!
+
 # Walking through NominalSaveTest
 * Current location in Prm_SAVE_FILE_cmdHandler() in File::write() from the top level call PrmDbTestFile::write()  in PrmDbTester.cpp in order to write the placeholder for the CRC (0xFFFF FFFF) on line 157 of PrmDbImpl.cpp in PrmDbImpl::PRM _SAVE_FILE_cmdHandler().
      <img width="1189" height="1112" alt="image" src="https://github.com/user-attachments/assets/182edf2e-f19b-4bf4-a919-17a7eb552ff2" />
