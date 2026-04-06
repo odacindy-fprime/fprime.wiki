@@ -11,10 +11,11 @@ https://github.com/nasa/fprime/pull/4586
 * Go to your fprime directory (e.g., cd /Users/coda/fprime-crc-prmDb-LOCAL-dev3/fprime)
 
 * How to run the code formatter from Michael Starch https://jpl.slack.com/archives/D0A1RAQPEF2/p1766190207174899
+```
 cd Svc/PrmDb
 fprime-util format -d .
 git add -u .
 git commit ....
 * Another way to format from Thomas Boyer-Chammard
 git diff --name-only devel...HEAD | fprime-util format --stdin
-
+```
