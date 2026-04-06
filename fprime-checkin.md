@@ -15,7 +15,11 @@ https://github.com/nasa/fprime/pull/4586
 cd Svc/PrmDb
 fprime-util format -d .
 git add -u .
-git commit ....
+git commit -m "issue-???? message...."
+git push
+
 * Another way to format from Thomas Boyer-Chammard
 git diff --name-only devel...HEAD | fprime-util format --stdin
 ```
+
+[Look here for "then do a pull request"](https://github.com/odacindy-fprime/fprime/wiki/Cindy-Notes-for-CRC-PrmDB-Unit--Test)
